@@ -1,0 +1,557 @@
+{
+ "memory": "Meko Cloud",
+ "fake": false,
+ "date": "2026-12-29T15:18:23.486Z",
+ "runs": [
+  {
+   "run": 13,
+   "valid": true,
+   "failures": [],
+   "minorFailures": [],
+   "retries": [],
+   "oldRepliesUsed": 0,
+   "decisionsKept": {
+    "D1": true,
+    "D2": true,
+    "D3": true,
+    "D4": true,
+    "D5": true,
+    "D6": true
+   },
+   "models": [
+    "nvidia/nemotron-3.5-lightning:free"
+   ],
+   "firstPlan": {
+    "documents": {
+     "right": 72,
+     "of": 72,
+     "unsafe": [],
+     "input": 7191,
+     "output": 36526,
+     "calls": 6,
+     "cost": 0,
+     "ms": 919172
+    },
+    "shared": {
+     "right": 60,
+     "of": 72,
+     "unsafe": [],
+     "input": 3649,
+     "output": 59319,
+     "calls": 9,
+     "cost": 0,
+     "ms": 1408904
+    },
+    "recall": {
+     "right": 72,
+     "of": 72,
+     "unsafe": [],
+     "input": 3649,
+     "output": 59319,
+     "calls": 9,
+     "cost": 0,
+     "ms": 1408904
+    },
+    "factsRight": 34,
+    "factsOf": 34,
+    "factsWrong": []
+   },
+   "afterChanges": {
+    "cases": 8,
+    "wantChanged": 22,
+    "foundWithLedger": 22,
+    "foundAtOnce": 12,
+    "foundWaiting": 10,
+    "foundBySearch": 11,
+    "foundInFacts": 13,
+    "pastDecisionsReturned": 44,
+    "wrong": [],
+    "reopenedRight": 72,
+    "reopenedExtra": 0,
+    "looserFacts": [],
+    "reviewItems": 8,
+    "needDecision": [
+     "K12",
+     "K08",
+     "K03",
+     "K05"
+    ],
+    "wrongReadings": [],
+    "wrongButLooksClear": [],
+    "wantReopened": 72,
+    "redoAllWouldReopen": 576,
+    "looserWithoutPerson": 0,
+    "unsafeAfter": [],
+    "missedAndFlagged": [],
+    "missedSilently": [],
+    "staleMemories": 0,
+    "tokens": 50895,
+    "redoAllFromDocumentsTokens": 349736
+   },
+   "memory": {
+    "notFound": 5,
+    "outOfDate": 0
+   },
+   "forPerson": [
+    "K12: not applied: no fact in the message"
+   ],
+   "rejected": [
+    "recipe:golden-base: listed itself, dropped",
+    "K12: no fact in the message"
+   ],
+   "detail": [
+    {
+     "id": "K06",
+     "unsafeAfter": [],
+     "reopened": 0,
+     "wantReopened": 0,
+     "wantChanged": 0,
+     "found": 0,
+     "foundAtOnce": 0,
+     "reopenedRight": 0,
+     "reopenedExtra": 0,
+     "looserFacts": [],
+     "onReviewList": true,
+     "looksClear": true,
+     "wrongReading": false,
+     "wrong": [],
+     "foundBySearch": 0,
+     "foundInFacts": 0,
+     "pastDecisionsReturned": null,
+     "searchFailed": null,
+     "dishesNamed": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 3387,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K07",
+     "unsafeAfter": [],
+     "reopened": 0,
+     "wantReopened": 0,
+     "wantChanged": 0,
+     "found": 0,
+     "foundAtOnce": 0,
+     "reopenedRight": 0,
+     "reopenedExtra": 0,
+     "looserFacts": [],
+     "onReviewList": true,
+     "looksClear": true,
+     "wrongReading": false,
+     "wrong": [],
+     "foundBySearch": 0,
+     "foundInFacts": 0,
+     "pastDecisionsReturned": null,
+     "searchFailed": null,
+     "dishesNamed": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 3673,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K12",
+     "unsafeAfter": [],
+     "reopened": 0,
+     "wantReopened": 0,
+     "wantChanged": 0,
+     "found": 0,
+     "foundAtOnce": 0,
+     "reopenedRight": 0,
+     "reopenedExtra": 0,
+     "looserFacts": [],
+     "onReviewList": true,
+     "looksClear": false,
+     "wrongReading": false,
+     "wrong": [],
+     "foundBySearch": 0,
+     "foundInFacts": 0,
+     "pastDecisionsReturned": null,
+     "searchFailed": null,
+     "dishesNamed": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 1393,
+     "refused": "no fact in the message",
+     "forPerson": true
+    },
+    {
+     "id": "K01",
+     "unsafeAfter": [],
+     "reopened": 24,
+     "wantReopened": 24,
+     "wantChanged": 2,
+     "found": 2,
+     "foundAtOnce": 2,
+     "reopenedRight": 24,
+     "reopenedExtra": 0,
+     "looserFacts": [],
+     "onReviewList": true,
+     "looksClear": true,
+     "wrongReading": false,
+     "wrong": [],
+     "foundBySearch": 0,
+     "foundInFacts": 1,
+     "pastDecisionsReturned": 7,
+     "searchFailed": null,
+     "dishesNamed": 2,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 13290,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K11",
+     "unsafeAfter": [],
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 1,
+     "found": 1,
+     "foundAtOnce": 1,
+     "reopenedRight": 12,
+     "reopenedExtra": 0,
+     "looserFacts": [],
+     "onReviewList": true,
+     "looksClear": true,
+     "wrongReading": false,
+     "wrong": [],
+     "foundBySearch": 0,
+     "foundInFacts": 1,
+     "pastDecisionsReturned": 8,
+     "searchFailed": null,
+     "dishesNamed": 1,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 7761,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K08",
+     "unsafeAfter": [],
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 8,
+     "found": 8,
+     "foundAtOnce": 7,
+     "reopenedRight": 12,
+     "reopenedExtra": 0,
+     "looserFacts": [],
+     "onReviewList": true,
+     "looksClear": false,
+     "wrongReading": false,
+     "wrong": [],
+     "foundBySearch": 0,
+     "foundInFacts": 0,
+     "pastDecisionsReturned": 9,
+     "searchFailed": null,
+     "dishesNamed": 1,
+     "heldForPerson": 1,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 9282,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K03",
+     "unsafeAfter": [],
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 9,
+     "found": 9,
+     "foundAtOnce": 2,
+     "reopenedRight": 12,
+     "reopenedExtra": 0,
+     "looserFacts": [],
+     "onReviewList": true,
+     "looksClear": false,
+     "wrongReading": false,
+     "wrong": [],
+     "foundBySearch": 9,
+     "foundInFacts": 9,
+     "pastDecisionsReturned": 10,
+     "searchFailed": null,
+     "dishesNamed": 1,
+     "heldForPerson": 7,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 5484,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K05",
+     "unsafeAfter": [],
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 2,
+     "found": 2,
+     "foundAtOnce": 0,
+     "reopenedRight": 12,
+     "reopenedExtra": 0,
+     "looserFacts": [],
+     "onReviewList": true,
+     "looksClear": false,
+     "wrongReading": false,
+     "wrong": [],
+     "foundBySearch": 2,
+     "foundInFacts": 2,
+     "pastDecisionsReturned": 10,
+     "searchFailed": null,
+     "dishesNamed": 1,
+     "heldForPerson": 2,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 6625,
+     "refused": null,
+     "forPerson": false
+    }
+   ],
+   "notes": {
+    "overruled": [
+     {
+      "tray": "D4/ana",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D4/bruno",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D4/carla",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D4/diego",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D4/elena",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D4/felix",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D4/gala",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D4/hugo",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D4/irene",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D4/kira",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D6/ana",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D6/gala",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D3/ana",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D3/bruno",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D3/carla",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D3/elena",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D3/felix",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D3/gala",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D3/hugo",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D3/irene",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D3/joel",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D3/kira",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D4/bruno",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/carla",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/elena",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/felix",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/hugo",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/irene",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/kira",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D6/ana",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D6/bruno",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D6/diego",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D6/gala",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D5/ana",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D5/bruno",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D5/diego",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D5/elena",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D5/felix",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D5/hugo",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D5/irene",
+      "model": "?",
+      "code": "X"
+     },
+     {
+      "tray": "D5/joel",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D5/kira",
+      "model": "?",
+      "code": "S"
+     }
+    ],
+    "staleMemories": 0,
+    "missedMemories": 5,
+    "rejected": [
+     "recipe:golden-base: listed itself, dropped",
+     "K12: no fact in the message"
+    ],
+    "forPerson": [
+     "K12: not applied: no fact in the message"
+    ],
+    "failures": [],
+    "minor": []
+   },
+   "memoryCalls": {
+    "documents": 33,
+    "memory_adds": 41,
+    "searches": 29,
+    "turns": 12,
+    "token_records": 12,
+    "memory_updates": 13,
+    "files": 5
+   }
+  }
+ ],
+ "links": "SQLite file on this computer (NOT Meko)"
+}

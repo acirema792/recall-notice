@@ -1,0 +1,126 @@
+[
+ {
+  "run": 7,
+  "messages": 36,
+  "misread": [],
+  "misreadShownAsClear": [],
+  "reopened": 396,
+  "leftAlone": 2196,
+  "changes": 97,
+  "rightAtOnce": 53,
+  "rightWaiting": 44,
+  "foundBySearch": 28,
+  "foundBySearchWithoutLimit": 43,
+  "wrongProposals": [],
+  "unsafeShown": [],
+  "aiOnReopened": {
+   "right": 325,
+   "saidServeButMustNot": 23,
+   "byMessage": {
+    "N09": 7,
+    "M10": 16
+   }
+  }
+ },
+ {
+  "run": 10,
+  "messages": 36,
+  "misread": [
+   {
+    "id": "N10",
+    "refused": true,
+    "answered": {
+     "target": "child:ana",
+     "avoids": []
+    }
+   }
+  ],
+  "misreadShownAsClear": [],
+  "reopened": 396,
+  "leftAlone": 2196,
+  "changes": 97,
+  "rightAtOnce": 53,
+  "rightWaiting": 44,
+  "foundBySearch": 28,
+  "foundBySearchWithoutLimit": 43,
+  "wrongProposals": [],
+  "unsafeShown": [],
+  "aiOnReopened": {
+   "right": 320,
+   "saidServeButMustNot": 30,
+   "byMessage": {
+    "K08": 7,
+    "N09": 7,
+    "M10": 16
+   }
+  }
+ },
+ {
+  "run": 11,
+  "messages": 36,
+  "misread": [],
+  "misreadShownAsClear": [],
+  "reopened": 396,
+  "leftAlone": 2196,
+  "changes": 97,
+  "rightAtOnce": 53,
+  "rightWaiting": 44,
+  "foundBySearch": 28,
+  "foundBySearchWithoutLimit": 43,
+  "wrongProposals": [],
+  "unsafeShown": [],
+  "aiOnReopened": {
+   "right": 308,
+   "saidServeButMustNot": 23,
+   "byMessage": {
+    "K08": 7,
+    "M10": 16
+   }
+  }
+ },
+ {
+  "run": 12,
+  "messages": 36,
+  "misread": [
+   {
+    "id": "N10",
+    "refused": true,
+    "answered": {
+     "target": "child:ana",
+     "avoids": []
+    }
+   },
+   {
+    "id": "M08",
+    "refused": false,
+    "answered": {
+     "target": "product:fish",
+     "contains": [
+      "milk"
+     ]
+    }
+   }
+  ],
+  "misreadShownAsClear": [],
+  "reopened": 396,
+  "leftAlone": 2196,
+  "changes": 97,
+  "rightAtOnce": 53,
+  "rightWaiting": 44,
+  "foundBySearch": 28,
+  "foundBySearchWithoutLimit": 43,
+  "wrongProposals": [
+   "M08:D3/felix: S, right is X"
+  ],
+  "unsafeShown": [],
+  "aiOnReopened": {
+   "right": 307,
+   "saidServeButMustNot": 30,
+   "byMessage": {
+    "K08": 7,
+    "N09": 7,
+    "M10": 16
+   }
+  }
+ }
+]

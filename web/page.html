@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recall Notice</title>
+<meta name="description" content="Correct one fact and see every decision that relied on it reopen.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%231d3fc4'/><path d='M4 8h8M9 5l3 3-3 3' stroke='white' stroke-width='2' fill='none'/></svg>">
+<link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+<header>
+  <p class="brand">Recall Notice</p>
+  <h1>One wrong fact. Which decisions relied on it?</h1>
+  <p class="lead">A school kitchen decided 72 lunch trays from facts in shared memory. Correct a fact, and the trays that used it reopen.</p>
+  <p class="honest">This is a demo with an invented school. No AI runs on this page, and its memory is a stand-in, not Meko.</p>
+</header>
+
+<main>
+  <section aria-labelledby="h-try">
+    <h2 id="h-try">Try one</h2>
+    <p class="hint">Each starts from a fresh plan.</p>
+    <div id="cases" class="cases"></div>
+    <label class="switch"><input type="checkbox" id="links" checked><span class="track" aria-hidden="true"></span><span><b>Follow the links</b> <span id="links-note"></span></span></label>
+  </section>
+
+  <section id="result" class="result" aria-live="polite"></section>
+
+  <div class="cols">
+    <section aria-labelledby="h-board">
+      <div class="row"><h2 id="h-board">The week's trays</h2><button id="reset" class="quiet">Start again</button></div>
+      <p id="final" class="hint"></p>
+      <table id="board"></table>
+      <p class="key"><span><i class="dot S"></i>Serve</span> <span><i class="dot X"></i>Don't serve</span> <span><i class="dot Q"></i>Ask a person</span> <span><i class="dot ring"></i>Checked again</span> <span><s>Old</s> <b>New</b> Changed</span></p>
+    </section>
+    <section id="why" class="why" aria-labelledby="h-why" tabindex="-1"></section>
+  </div>
+
+  <section aria-labelledby="h-review" id="review">
+    <h2 id="h-review">Waiting for a person</h2>
+    <p class="hint">Every message stays here until a person confirms how it was read. A correction you send below is only listed if it takes something away. Names are typed, not checked.</p>
+    <div id="items"></div>
+    <details id="settled" hidden><summary></summary><ul></ul></details>
+  </section>
+
+  <section aria-labelledby="h-own">
+    <h2 id="h-own">Send your own correction</h2>
+    <form id="own">
+      <label for="target">What changed?</label>
+      <select id="target"></select>
+      <p id="now" class="hint"></p>
+      <div id="fields"></div>
+      <button class="main">Send correction</button>
+    </form>
+  </section>
+
+  <section aria-labelledby="h-log">
+    <h2 id="h-log">Check the record</h2>
+    <p>Every fact and decision is written to a log. Each line seals the one before it. If you kept the last seal, a later edit shows.</p>
+    <div class="buttons"><button id="check">Check the log</button><button id="tamper">Change one word, then check</button><button id="save">Download the log</button></div>
+    <p id="log-out" class="log-out" role="status"></p>
+  </section>
+  <section aria-labelledby="h-measured">
+    <h2 id="h-measured">Measured with a real AI</h2>
+    <p>Not on this page: these are separate runs of a free AI model, on a local stand-in and not on Meko. Two smaller runs on Meko itself are in the README, with their weak points.</p>
+    <dl class="measured">
+      <div><dt>97 of 97</dt><dd>tray changes reached by following the links after 36 messages, in each of 4 runs. 44 of them wait for a person to agree.</dd></div>
+      <div><dt>28 of 97</dt><dd>named by a simple search of past decisions. 43 if it may pick more dishes.</dd></div>
+      <div><dt>0</dt><dd>unsafe trays shown afterwards. The AI alone would have served 23 to 30 trays it must not. The rule stopped them.</dd></div>
+    </dl>
+    <p class="hint">Two more runs stopped on a fault in our code, since fixed. For the first plan, giving the AI every document works as well. The kitchen is invented, and we wrote the messages ourselves.</p>
+  </section>
+</main>
+
+<footer>
+  <h2>What is real here</h2>
+  <ul>
+    <li>The rule, the links and the log are the project's own code, running in your browser.</li>
+    <li>The shared memory on this page is a local stand-in. <b>It is not Meko.</b></li>
+    <li>No AI runs on this page. The facts were typed by hand, and the five messages were prepared.</li>
+    <li>The school, children, products and suppliers are invented. Don't use this for real food decisions.</li>
+  </ul>
+</footer>
+<noscript>This page needs JavaScript.</noscript>
+<script type="module" src="web/app.mjs"></script>
+</body>
+</html>

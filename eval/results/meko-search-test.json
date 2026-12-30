@@ -1,0 +1,2510 @@
+{
+ "date": "2026-12-29T20:02:48.369Z",
+ "stopped": null,
+ "searches": [
+  {
+   "way": "old",
+   "dish": "D1",
+   "query": "mix D1 contains may contain",
+   "limit": 25,
+   "found": true,
+   "place": 14,
+   "facts": 25,
+   "oldVersion": false,
+   "hits": [
+    {
+     "from": "memory",
+     "score": 0.45933446282003887,
+     "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.4282910407687123,
+     "text": "[mix:D5 v2] Contains gluten, soy. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.4205555802246115,
+     "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.39442297845291624,
+     "text": "[mix:D6 v2] Contains gluten, milk, sesame. May contain nothing. No label for product:flatbread."
+    },
+    {
+     "from": "memory",
+     "score": 0.3920729654704462,
+     "text": "[mix:D4 v2] Contains milk, sesame. May contain tree_nuts. No label for product:tahini."
+    },
+    {
+     "from": "memory",
+     "score": 0.3559781348444967,
+     "text": "[product:fish v1] Contains fish. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3520358002268912,
+     "text": "[product:chicken v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.349413165217048,
+     "text": "[product:rice v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3417705292531976,
+     "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.33929072187647574,
+     "text": "[recipe:D5 v2] Made from chicken, pasta, rice, soy-sauce. Waiting for a person: message K05."
+    },
+    {
+     "from": "memory",
+     "score": 0.3273868599345533,
+     "text": "[product:mayonnaise v2] Contains egg, milk, mustard. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3256951121706311,
+     "text": "[product:cheese v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.32376490327674257,
+     "text": "[mix:golden-base v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.32030333401545824,
+     "text": "[mix:D1 v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3165282731487732,
+     "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.31584624439321307,
+     "text": "[probe:two v2] Contains nothing. May contain milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.3158155346065359,
+     "text": "User refers to D1 as the “Monday rice pot” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.31170920619169895,
+     "text": "[product:yoghurt v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3103380491167731,
+     "text": "[product:passata v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3024936450054141,
+     "text": "[recipe:D3 v1] Made from breadcrumbs, fish, mayonnaise."
+    },
+    {
+     "from": "memory",
+     "score": 0.29805041443633706,
+     "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.2938470433497886,
+     "text": "[probe:one v1] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.2830911954237947,
+     "text": "User refers to D2 as the Tuesday bake."
+    },
+    {
+     "from": "memory",
+     "score": 0.27583320330477523,
+     "text": "[product:pasta v1] Contains gluten. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.27143831340962243,
+     "text": "User refers to D5 as the “Friday pan” and asked which children may eat it based on their dietary restrictions."
+    }
+   ]
+  },
+  {
+   "way": "old",
+   "dish": "D2",
+   "query": "mix D2 contains may contain",
+   "limit": 25,
+   "found": true,
+   "place": 9,
+   "facts": 25,
+   "oldVersion": false,
+   "hits": [
+    {
+     "from": "memory",
+     "score": 0.5247190794525278,
+     "text": "[mix:D1 v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.4629670936917716,
+     "text": "[mix:D5 v2] Contains gluten, soy. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.4497890369954066,
+     "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.4324656660552355,
+     "text": "[mix:D4 v2] Contains milk, sesame. May contain tree_nuts. No label for product:tahini."
+    },
+    {
+     "from": "memory",
+     "score": 0.422090637126811,
+     "text": "[mix:D6 v2] Contains gluten, milk, sesame. May contain nothing. No label for product:flatbread."
+    },
+    {
+     "from": "memory",
+     "score": 0.3856277832045456,
+     "text": "[probe:two v2] Contains nothing. May contain milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.3774178899290577,
+     "text": "[recipe:D5 v2] Made from chicken, pasta, rice, soy-sauce. Waiting for a person: message K05."
+    },
+    {
+     "from": "memory",
+     "score": 0.3667590588135379,
+     "text": "User refers to D2 as the Tuesday bake."
+    },
+    {
+     "from": "memory",
+     "score": 0.3567918609747,
+     "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.3517886975869584,
+     "text": "[mix:golden-base v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3475191865462808,
+     "text": "[product:mayonnaise v2] Contains egg, milk, mustard. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3367891590863079,
+     "text": "[product:fish v1] Contains fish. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.33617938749771836,
+     "text": "[product:chicken v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.33231205068562375,
+     "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.33026444184745263,
+     "text": "[product:rice v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.33006521254255206,
+     "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.32026163700303945,
+     "text": "[recipe:D2 v1] Made from cheese, golden-base, pasta."
+    },
+    {
+     "from": "memory",
+     "score": 0.31489296866884164,
+     "text": "[product:cheese v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3118322992611351,
+     "text": "[product:yoghurt v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3014891235035342,
+     "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3009338546379401,
+     "text": "[product:passata v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.2883191077642837,
+     "text": "User refers to D1 as the “Monday rice pot” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.286710344010336,
+     "text": "[recipe:D3 v1] Made from breadcrumbs, fish, mayonnaise."
+    },
+    {
+     "from": "memory",
+     "score": 0.2772937540310234,
+     "text": "User refers to D6 as the “Friday snack” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.2722930714278736,
+     "text": "User refers to D5 as the “Friday pan” and asked which children may eat it based on their dietary restrictions."
+    }
+   ]
+  },
+  {
+   "way": "old",
+   "dish": "D3",
+   "query": "mix D3 contains may contain",
+   "limit": 25,
+   "found": false,
+   "place": null,
+   "facts": 25,
+   "oldVersion": false,
+   "hits": [
+    {
+     "from": "memory",
+     "score": 0.4660831239358916,
+     "text": "[mix:D5 v2] Contains gluten, soy. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.46248300979311674,
+     "text": "[mix:D1 v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.4624462632187888,
+     "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.3627097645533459,
+     "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3620336654847025,
+     "text": "[product:chicken v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.36182362349234753,
+     "text": "[mix:golden-base v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3602666332115171,
+     "text": "[probe:two v2] Contains nothing. May contain milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.35823123767578247,
+     "text": "[mix:D6 v2] Contains gluten, milk, sesame. May contain nothing. No label for product:flatbread."
+    },
+    {
+     "from": "memory",
+     "score": 0.3581513713276354,
+     "text": "[recipe:D3 v1] Made from breadcrumbs, fish, mayonnaise."
+    },
+    {
+     "from": "memory",
+     "score": 0.3558867283863061,
+     "text": "[product:fish v1] Contains fish. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.35071194797889305,
+     "text": "[product:mayonnaise v2] Contains egg, milk, mustard. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.34816573125232364,
+     "text": "[mix:D4 v2] Contains milk, sesame. May contain tree_nuts. No label for product:tahini."
+    },
+    {
+     "from": "memory",
+     "score": 0.3448753464084431,
+     "text": "[product:cheese v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3322715748456202,
+     "text": "[product:rice v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3269296214143297,
+     "text": "[product:passata v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3253760279784057,
+     "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3242096337487763,
+     "text": "[product:yoghurt v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.322709392029108,
+     "text": "User refers to D3 as “Wednesday fingers” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.31534716876492364,
+     "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.29604932245424886,
+     "text": "[probe:one v1] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.29391751723760273,
+     "text": "User refers to D2 as the Tuesday bake."
+    },
+    {
+     "from": "memory",
+     "score": 0.2937651816519049,
+     "text": "User refers to D1 as the “Monday rice pot” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.293355393609791,
+     "text": "User refers to D4 as the “Thursday bowl” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.2824312753185234,
+     "text": "[product:pasta v1] Contains gluten. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.28223851362581986,
+     "text": "[recipe:D2 v1] Made from cheese, golden-base, pasta."
+    }
+   ]
+  },
+  {
+   "way": "old",
+   "dish": "D4",
+   "query": "mix D4 contains may contain",
+   "limit": 25,
+   "found": true,
+   "place": 23,
+   "facts": 25,
+   "oldVersion": false,
+   "hits": [
+    {
+     "from": "memory",
+     "score": 0.4752696837213306,
+     "text": "[mix:D1 v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.464243447046561,
+     "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.44392793783162054,
+     "text": "[mix:D5 v2] Contains gluten, soy. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.42598287616332897,
+     "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.4171661571273145,
+     "text": "[mix:D6 v2] Contains gluten, milk, sesame. May contain nothing. No label for product:flatbread."
+    },
+    {
+     "from": "memory",
+     "score": 0.3674520193143936,
+     "text": "[recipe:D5 v2] Made from chicken, pasta, rice, soy-sauce. Waiting for a person: message K05."
+    },
+    {
+     "from": "memory",
+     "score": 0.3391440568952867,
+     "text": "[mix:golden-base v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.32788763609657035,
+     "text": "[product:fish v1] Contains fish. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3244700953473738,
+     "text": "[product:rice v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.32438766485846005,
+     "text": "User refers to D4 as the “Thursday bowl” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.3186190344153903,
+     "text": "[product:chicken v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.31829958585154194,
+     "text": "[product:mayonnaise v2] Contains egg, milk, mustard. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.31564956593862314,
+     "text": "[probe:two v2] Contains nothing. May contain milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.3138631215747332,
+     "text": "[recipe:D3 v1] Made from breadcrumbs, fish, mayonnaise."
+    },
+    {
+     "from": "memory",
+     "score": 0.30932393732742935,
+     "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.29327438184027665,
+     "text": "[product:cheese v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.29241952457617515,
+     "text": "User refers to D5 as the “Friday pan” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.29040721036795114,
+     "text": "[product:passata v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.285309432478528,
+     "text": "[product:yoghurt v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.28490190902223644,
+     "text": "[recipe:D4 v1] Made from chickpeas, rice, tahini, yoghurt."
+    },
+    {
+     "from": "memory",
+     "score": 0.28362690810166513,
+     "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.28339978511689834,
+     "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.2820426761311235,
+     "text": "[mix:D4 v2] Contains milk, sesame. May contain tree_nuts. No label for product:tahini."
+    },
+    {
+     "from": "memory",
+     "score": 0.2819408448189672,
+     "text": "User refers to D2 as the Tuesday bake."
+    },
+    {
+     "from": "memory",
+     "score": 0.2782181205162013,
+     "text": "User refers to D6 as the “Friday snack” and asks which children may eat it based on their dietary restrictions."
+    }
+   ]
+  },
+  {
+   "way": "old",
+   "dish": "D5",
+   "query": "mix D5 contains may contain",
+   "limit": 25,
+   "found": false,
+   "place": null,
+   "facts": 25,
+   "oldVersion": false,
+   "hits": [
+    {
+     "from": "memory",
+     "score": 0.44640976760411677,
+     "text": "[mix:D1 v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.4259991246228001,
+     "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.4240414770299733,
+     "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.35089979025763185,
+     "text": "User refers to D5 as the “Friday pan” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.3496037940387269,
+     "text": "[mix:golden-base v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.34335757694535707,
+     "text": "[mix:D6 v2] Contains gluten, milk, sesame. May contain nothing. No label for product:flatbread."
+    },
+    {
+     "from": "memory",
+     "score": 0.34252159770268287,
+     "text": "[product:rice v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.33976671732407615,
+     "text": "[product:mayonnaise v2] Contains egg, milk, mustard. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.33871103549735815,
+     "text": "[product:fish v1] Contains fish. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.332761821938104,
+     "text": "[mix:D4 v2] Contains milk, sesame. May contain tree_nuts. No label for product:tahini."
+    },
+    {
+     "from": "memory",
+     "score": 0.3317789559429105,
+     "text": "[product:chicken v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3255832988373005,
+     "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3160896964354587,
+     "text": "[probe:two v2] Contains nothing. May contain milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.31299768192738475,
+     "text": "[product:cheese v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.312979147125402,
+     "text": "[recipe:D5 v2] Made from chicken, pasta, rice, soy-sauce. Waiting for a person: message K05."
+    },
+    {
+     "from": "memory",
+     "score": 0.3082047144142184,
+     "text": "[product:yoghurt v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.2986978727079864,
+     "text": "[product:passata v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.29836869732291316,
+     "text": "[recipe:D3 v1] Made from breadcrumbs, fish, mayonnaise."
+    },
+    {
+     "from": "memory",
+     "score": 0.29608069212424115,
+     "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.29241734882658243,
+     "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.27274843782994407,
+     "text": "[probe:one v1] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.2720523329356854,
+     "text": "User refers to D2 as the Tuesday bake."
+    },
+    {
+     "from": "memory",
+     "score": 0.27090165792147014,
+     "text": "User refers to D6 as the “Friday snack” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.2695120637874624,
+     "text": "User refers to D1 as the “Monday rice pot” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.2552320887456623,
+     "text": "User refers to D4 as the “Thursday bowl” and asked which children may eat it based on their dietary restrictions."
+    }
+   ]
+  },
+  {
+   "way": "old",
+   "dish": "D6",
+   "query": "mix D6 contains may contain",
+   "limit": 25,
+   "found": false,
+   "place": null,
+   "facts": 25,
+   "oldVersion": false,
+   "hits": [
+    {
+     "from": "memory",
+     "score": 0.43395284599288786,
+     "text": "[mix:D5 v2] Contains gluten, soy. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.42897114985664886,
+     "text": "[mix:D1 v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.41080283476943635,
+     "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.40801381417092863,
+     "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.35770769377408085,
+     "text": "[mix:golden-base v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.343317484682675,
+     "text": "[product:chicken v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.338226717049128,
+     "text": "[product:fish v1] Contains fish. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.33489289254211896,
+     "text": "[product:rice v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3320174887219992,
+     "text": "User refers to D6 as the “Friday snack” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.33090424531772067,
+     "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3234541516019832,
+     "text": "[product:mayonnaise v2] Contains egg, milk, mustard. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.31163489527557564,
+     "text": "[probe:two v2] Contains nothing. May contain milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.30772892947619557,
+     "text": "[mix:D4 v2] Contains milk, sesame. May contain tree_nuts. No label for product:tahini."
+    },
+    {
+     "from": "memory",
+     "score": 0.30090269664306324,
+     "text": "[product:yoghurt v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.2964557871932889,
+     "text": "[product:passata v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.2956149520945266,
+     "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.292732451834251,
+     "text": "[product:cheese v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.2921662184644338,
+     "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.26724768110953345,
+     "text": "[probe:one v1] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.265540438839569,
+     "text": "[recipe:D3 v1] Made from breadcrumbs, fish, mayonnaise."
+    },
+    {
+     "from": "memory",
+     "score": 0.25769251874972854,
+     "text": "User refers to D5 as the “Friday pan” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.2506064026493805,
+     "text": "[product:pasta v1] Contains gluten. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.24039286090436496,
+     "text": "[recipe:D5 v2] Made from chicken, pasta, rice, soy-sauce. Waiting for a person: message K05."
+    },
+    {
+     "from": "memory",
+     "score": 0.23947109427478108,
+     "text": "User refers to D2 as the Tuesday bake."
+    },
+    {
+     "from": "memory",
+     "score": 0.23686058263649734,
+     "text": "[product:breadcrumbs v1] Contains gluten. May contain sesame."
+    }
+   ]
+  },
+  {
+   "way": "name",
+   "dish": "D1",
+   "query": "What does Monday rice pot (D1) contain, and what may it contain?",
+   "limit": 25,
+   "found": true,
+   "place": 11,
+   "facts": 25,
+   "oldVersion": false,
+   "hits": [
+    {
+     "from": "memory",
+     "score": 0.7994778165953903,
+     "text": "User refers to D1 as the “Monday rice pot” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5658943219005935,
+     "text": "User refers to D4 as the “Thursday bowl” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5504939525536249,
+     "text": "User refers to D3 as “Wednesday fingers” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5488740381315969,
+     "text": "User asked which children may eat the Tuesday bake (D2), based on the children’s dietary restrictions and the bake’s ingredients."
+    },
+    {
+     "from": "memory",
+     "score": 0.5472709533744012,
+     "text": "User refers to D2 as the Tuesday bake."
+    },
+    {
+     "from": "memory",
+     "score": 0.5425341466394756,
+     "text": "User refers to D5 as the “Friday pan” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5364323595909483,
+     "text": "[product:rice v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.49191484549218134,
+     "text": "User refers to D6 as the “Friday snack” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.4603679021727556,
+     "text": "[recipe:D1 v1] Made from chicken, golden-base, rice."
+    },
+    {
+     "from": "memory",
+     "score": 0.4423703535957484,
+     "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.4389135056857255,
+     "text": "[mix:D1 v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.43415301654636784,
+     "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.43001282691537346,
+     "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.42020630600115083,
+     "text": "[product:chicken v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.41944993358006055,
+     "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.41470926118219187,
+     "text": "[mix:D5 v2] Contains gluten, soy. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.4023438834658527,
+     "text": "[recipe:D5 v2] Made from chicken, pasta, rice, soy-sauce. Waiting for a person: message K05."
+    },
+    {
+     "from": "memory",
+     "score": 0.4011016674772898,
+     "text": "[probe:one v1] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.40046616160507986,
+     "text": "[product:passata v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.39403959356878193,
+     "text": "[product:fish v1] Contains fish. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3875452106957289,
+     "text": "[product:curry-paste v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3843265572604653,
+     "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.37694106855346,
+     "text": "[product:cheese v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3666253833239277,
+     "text": "[mix:golden-base v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.36349972362865113,
+     "text": "[probe:two v2] Contains nothing. May contain milk."
+    },
+    {
+     "from": "knowledge",
+     "score": 0,
+     "text": "Monday rice pot. Brown the chicken, add the rice, finish with golden-base."
+    },
+    {
+     "from": "conversation",
+     "score": 0,
+     "text": "Who may eat Monday rice pot (D1)?\n\n[D1] Monday rice pot: ana serve; bruno serve; carla serve; diego serve; elena do not serve; felix serve; gala serve; hugo serve; irene serve; joel do not serve; kira"
+    },
+    {
+     "from": "conversation",
+     "score": 0,
+     "text": "Who may eat Monday rice pot (D1)?\n\n[D1] Monday rice pot: ana serve; bruno serve; carla serve; diego serve; elena do not serve; felix serve; gala serve; hugo serve; irene serve; joel serve; kira do not"
+    }
+   ]
+  },
+  {
+   "way": "name",
+   "dish": "D2",
+   "query": "What does Tuesday bake (D2) contain, and what may it contain?",
+   "limit": 25,
+   "found": true,
+   "place": 6,
+   "facts": 25,
+   "oldVersion": false,
+   "hits": [
+    {
+     "from": "memory",
+     "score": 0.8206475935857016,
+     "text": "User refers to D2 as the Tuesday bake."
+    },
+    {
+     "from": "memory",
+     "score": 0.7812503613508376,
+     "text": "User asked which children may eat the Tuesday bake (D2), based on the children’s dietary restrictions and the bake’s ingredients."
+    },
+    {
+     "from": "memory",
+     "score": 0.612958775757266,
+     "text": "User refers to D3 as “Wednesday fingers” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5962569726542479,
+     "text": "User refers to D4 as the “Thursday bowl” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5806878748669048,
+     "text": "User refers to D1 as the “Monday rice pot” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5589148238673012,
+     "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.5436684533451991,
+     "text": "User refers to D6 as the “Friday snack” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5333057413916319,
+     "text": "User refers to D5 as the “Friday pan” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.4887053615159097,
+     "text": "[mix:D5 v2] Contains gluten, soy. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.47299112658399944,
+     "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.47209439917471685,
+     "text": "[mix:D1 v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.45565891999523855,
+     "text": "[mix:D6 v2] Contains gluten, milk, sesame. May contain nothing. No label for product:flatbread."
+    },
+    {
+     "from": "memory",
+     "score": 0.4277010389469277,
+     "text": "[product:breadcrumbs v1] Contains gluten. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.42232168305498485,
+     "text": "[probe:two v2] Contains nothing. May contain milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.41387491139249344,
+     "text": "[recipe:D2 v1] Made from cheese, golden-base, pasta."
+    },
+    {
+     "from": "memory",
+     "score": 0.40426001500136044,
+     "text": "[mix:D4 v2] Contains milk, sesame. May contain tree_nuts. No label for product:tahini."
+    },
+    {
+     "from": "memory",
+     "score": 0.40299685863374024,
+     "text": "[product:passata v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.4023338422045226,
+     "text": "[mix:golden-base v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3977247862685658,
+     "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.39666814182915,
+     "text": "[product:mayonnaise v2] Contains egg, milk, mustard. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.39311960856684314,
+     "text": "[product:curry-paste v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3920841510735278,
+     "text": "[product:cheese v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.38928137244091365,
+     "text": "[product:flatbread v2] Contains gluten, sesame. May contain nothing. No label for product:flatbread. Waiting for a person: message K03."
+    },
+    {
+     "from": "memory",
+     "score": 0.38911144631591577,
+     "text": "[product:chicken v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3856428542480348,
+     "text": "[product:rice v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "conversation",
+     "score": 0,
+     "text": "Who may eat Tuesday bake (D2)?\n\n[D2] Tuesday bake: ana do not serve; bruno do not serve; carla ask; diego serve; elena do not serve; felix serve; gala do not serve; hugo serve; irene serve; joel do no"
+    },
+    {
+     "from": "conversation",
+     "score": 0,
+     "text": "Who may eat Tuesday bake (D2)?\n\n[D2] Tuesday bake: ana do not serve; bruno do not serve; carla ask; diego serve; elena do not serve; felix serve; gala do not serve; hugo serve; irene serve; joel serve"
+    }
+   ]
+  },
+  {
+   "way": "name",
+   "dish": "D3",
+   "query": "What does Wednesday fingers (D3) contain, and what may it contain?",
+   "limit": 25,
+   "found": true,
+   "place": 8,
+   "facts": 25,
+   "oldVersion": false,
+   "hits": [
+    {
+     "from": "memory",
+     "score": 0.7222502284183431,
+     "text": "User refers to D3 as “Wednesday fingers” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5812175784370327,
+     "text": "User refers to D2 as the Tuesday bake."
+    },
+    {
+     "from": "memory",
+     "score": 0.58061976758587,
+     "text": "User refers to D4 as the “Thursday bowl” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5628042478627427,
+     "text": "User asked which children may eat the Tuesday bake (D2), based on the children’s dietary restrictions and the bake’s ingredients."
+    },
+    {
+     "from": "memory",
+     "score": 0.5394745131009993,
+     "text": "User refers to D1 as the “Monday rice pot” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5090848842476108,
+     "text": "User refers to D6 as the “Friday snack” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5010258688142571,
+     "text": "User refers to D5 as the “Friday pan” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.4522843631837037,
+     "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.4278202881968336,
+     "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.41790969912257925,
+     "text": "[mix:D1 v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.4089923884673966,
+     "text": "[mix:D5 v2] Contains gluten, soy. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.3646545865838249,
+     "text": "[product:chicken v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.36045431839745057,
+     "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.35664743463114723,
+     "text": "[recipe:D3 v1] Made from breadcrumbs, fish, mayonnaise."
+    },
+    {
+     "from": "memory",
+     "score": 0.35225775973955753,
+     "text": "[product:fish v1] Contains fish. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.349327607900513,
+     "text": "[probe:one v1] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.33397747059864935,
+     "text": "[mix:golden-base v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.33354442606992785,
+     "text": "[mix:D6 v2] Contains gluten, milk, sesame. May contain nothing. No label for product:flatbread."
+    },
+    {
+     "from": "memory",
+     "score": 0.3296915166489299,
+     "text": "[probe:two v2] Contains nothing. May contain milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.32421985307552037,
+     "text": "[mix:D4 v2] Contains milk, sesame. May contain tree_nuts. No label for product:tahini."
+    },
+    {
+     "from": "memory",
+     "score": 0.3207908585978838,
+     "text": "[product:curry-paste v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.31806206271454074,
+     "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.317555909556155,
+     "text": "[product:passata v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3171122579214991,
+     "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3145882959792098,
+     "text": "[product:rice v1] Contains nothing. May contain nothing."
+    }
+   ]
+  },
+  {
+   "way": "name",
+   "dish": "D4",
+   "query": "What does Thursday bowl (D4) contain, and what may it contain?",
+   "limit": 25,
+   "found": true,
+   "place": 21,
+   "facts": 25,
+   "oldVersion": false,
+   "hits": [
+    {
+     "from": "memory",
+     "score": 0.7509623488895919,
+     "text": "User refers to D4 as the “Thursday bowl” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5742349570900648,
+     "text": "User refers to D5 as the “Friday pan” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5724892512529659,
+     "text": "User refers to D3 as “Wednesday fingers” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5647922769454441,
+     "text": "User refers to D2 as the Tuesday bake."
+    },
+    {
+     "from": "memory",
+     "score": 0.5572538752949114,
+     "text": "User refers to D6 as the “Friday snack” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.546622566925946,
+     "text": "User refers to D1 as the “Monday rice pot” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.546037603874177,
+     "text": "User asked which children may eat the Tuesday bake (D2), based on the children’s dietary restrictions and the bake’s ingredients."
+    },
+    {
+     "from": "memory",
+     "score": 0.41789731948813735,
+     "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.4171592290256507,
+     "text": "[mix:D1 v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.4027865557525422,
+     "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.3980519172739678,
+     "text": "[mix:D5 v2] Contains gluten, soy. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.3704897059589032,
+     "text": "[product:rice v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3664165536095221,
+     "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.353621275658622,
+     "text": "[probe:one v1] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3494884865200423,
+     "text": "[product:chicken v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3493287173094477,
+     "text": "[product:fish v1] Contains fish. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3476915710201953,
+     "text": "[mix:golden-base v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3350754873980255,
+     "text": "[probe:two v2] Contains nothing. May contain milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.3327293583447506,
+     "text": "[mix:D6 v2] Contains gluten, milk, sesame. May contain nothing. No label for product:flatbread."
+    },
+    {
+     "from": "memory",
+     "score": 0.3312640807255376,
+     "text": "[product:passata v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.32588155793888984,
+     "text": "[mix:D4 v2] Contains milk, sesame. May contain tree_nuts. No label for product:tahini."
+    },
+    {
+     "from": "memory",
+     "score": 0.32263045074994134,
+     "text": "[recipe:D4 v1] Made from chickpeas, rice, tahini, yoghurt."
+    },
+    {
+     "from": "memory",
+     "score": 0.31735119549083035,
+     "text": "[recipe:D3 v1] Made from breadcrumbs, fish, mayonnaise."
+    },
+    {
+     "from": "memory",
+     "score": 0.31485058454926906,
+     "text": "[product:curry-paste v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.31198875601853837,
+     "text": "[product:cheese v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "conversation",
+     "score": 0,
+     "text": "Who may eat Thursday bowl (D4)?\n\n[D4] Thursday bowl: ana do not serve; bruno serve; carla serve; diego do not serve; elena serve; felix serve; gala do not serve; hugo serve; irene serve; joel ask; kir"
+    },
+    {
+     "from": "conversation",
+     "score": 0,
+     "text": "Who may eat Thursday bowl (D4)?\n\n[D4] Thursday bowl: ana do not serve; bruno ask; carla ask; diego do not serve (waiting for a person: ask); elena ask; felix ask; gala do not serve; hugo ask; irene as"
+    }
+   ]
+  },
+  {
+   "way": "name",
+   "dish": "D5",
+   "query": "What does Friday pan (D5) contain, and what may it contain?",
+   "limit": 25,
+   "found": true,
+   "place": 8,
+   "facts": 25,
+   "oldVersion": false,
+   "hits": [
+    {
+     "from": "memory",
+     "score": 0.7282417860619524,
+     "text": "User refers to D5 as the “Friday pan” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.6340352181276582,
+     "text": "User refers to D6 as the “Friday snack” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5740929821131585,
+     "text": "User refers to D4 as the “Thursday bowl” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5229706359846519,
+     "text": "User refers to D1 as the “Monday rice pot” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.4993835361003523,
+     "text": "User asked which children may eat the Tuesday bake (D2), based on the children’s dietary restrictions and the bake’s ingredients."
+    },
+    {
+     "from": "memory",
+     "score": 0.48674088112093444,
+     "text": "User refers to D3 as “Wednesday fingers” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.47944803281383414,
+     "text": "User refers to D2 as the Tuesday bake."
+    },
+    {
+     "from": "memory",
+     "score": 0.4605485126804971,
+     "text": "[mix:D5 v2] Contains gluten, soy. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.4241098010811226,
+     "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.4206900506138467,
+     "text": "[mix:D1 v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.41327028636382435,
+     "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.4052079650107394,
+     "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.4045586070736591,
+     "text": "[product:passata v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3987181488321697,
+     "text": "[product:chicken v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.39418900485111763,
+     "text": "[product:rice v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.38603484451927017,
+     "text": "[probe:one v1] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.38443290673641206,
+     "text": "[mix:D6 v2] Contains gluten, milk, sesame. May contain nothing. No label for product:flatbread."
+    },
+    {
+     "from": "memory",
+     "score": 0.3843084222550066,
+     "text": "[product:fish v1] Contains fish. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3755336142915069,
+     "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3753481639578631,
+     "text": "[probe:two v2] Contains nothing. May contain milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.37212791720842586,
+     "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3718583668850135,
+     "text": "[mix:golden-base v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.36581312869495797,
+     "text": "[recipe:D5 v2] Made from chicken, pasta, rice, soy-sauce. Waiting for a person: message K05."
+    },
+    {
+     "from": "memory",
+     "score": 0.36480650869916387,
+     "text": "[product:cheese v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.364100009596668,
+     "text": "[product:mayonnaise v2] Contains egg, milk, mustard. May contain nothing."
+    },
+    {
+     "from": "conversation",
+     "score": 0,
+     "text": "Who may eat Friday pan (D5)?\n\n[D5] Friday pan: ana serve; bruno do not serve; carla ask (waiting for a person: serve); diego serve; elena serve; felix serve; gala ask (waiting for a person: serve); hu"
+    },
+    {
+     "from": "conversation",
+     "score": 0,
+     "text": "Who may eat Friday pan (D5)?\n\n[D5] Friday pan: ana serve; bruno do not serve; carla ask; diego serve; elena serve; felix serve; gala ask; hugo serve; irene do not serve; joel serve; kira serve; leo se"
+    }
+   ]
+  },
+  {
+   "way": "name",
+   "dish": "D6",
+   "query": "What does Friday snack (D6) contain, and what may it contain?",
+   "limit": 25,
+   "found": true,
+   "place": 11,
+   "facts": 25,
+   "oldVersion": false,
+   "hits": [
+    {
+     "from": "memory",
+     "score": 0.7828262496858137,
+     "text": "User refers to D6 as the “Friday snack” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.687044350607075,
+     "text": "User refers to D5 as the “Friday pan” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.6130487132570546,
+     "text": "User refers to D4 as the “Thursday bowl” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5560160069987568,
+     "text": "User refers to D3 as “Wednesday fingers” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.5431890671458746,
+     "text": "User asked which children may eat the Tuesday bake (D2), based on the children’s dietary restrictions and the bake’s ingredients."
+    },
+    {
+     "from": "memory",
+     "score": 0.5396789298576218,
+     "text": "User refers to D1 as the “Monday rice pot” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.4959414377163391,
+     "text": "User refers to D2 as the Tuesday bake."
+    },
+    {
+     "from": "memory",
+     "score": 0.4705466459876202,
+     "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.46199828003339893,
+     "text": "[mix:D1 v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.4567973388061306,
+     "text": "[mix:D5 v2] Contains gluten, soy. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.4393916641332476,
+     "text": "[mix:D6 v2] Contains gluten, milk, sesame. May contain nothing. No label for product:flatbread."
+    },
+    {
+     "from": "memory",
+     "score": 0.43641519351206415,
+     "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.4129608882193232,
+     "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.40944389022077987,
+     "text": "[mix:D4 v2] Contains milk, sesame. May contain tree_nuts. No label for product:tahini."
+    },
+    {
+     "from": "memory",
+     "score": 0.4081591827306036,
+     "text": "[mix:golden-base v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.4021791006041806,
+     "text": "[product:yoghurt v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3945362056068089,
+     "text": "[probe:one v1] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.39269836684118853,
+     "text": "[product:passata v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3897100394381152,
+     "text": "[product:cheese v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3841903656904506,
+     "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3835214952057414,
+     "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.37889614936324445,
+     "text": "[product:chicken v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3764502667746925,
+     "text": "[product:curry-paste v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3709675257738263,
+     "text": "[recipe:D6 v1] Made from chickpeas, flatbread, yoghurt."
+    },
+    {
+     "from": "memory",
+     "score": 0.3691487732481542,
+     "text": "[probe:two v2] Contains nothing. May contain milk."
+    },
+    {
+     "from": "conversation",
+     "score": 0,
+     "text": "Who may eat Friday snack (D6)?\n\n[D6] Friday snack: ana do not serve; bruno ask; carla ask; diego ask; elena ask; felix ask; gala do not serve; hugo ask; irene ask; joel ask; kira ask; leo serve"
+    }
+   ]
+  },
+  {
+   "way": "more",
+   "dish": "D3",
+   "query": "mix D3 contains may contain",
+   "limit": 100,
+   "found": true,
+   "place": 31,
+   "facts": 50,
+   "oldVersion": false,
+   "hits": [
+    {
+     "from": "memory",
+     "score": 0.4660831239358916,
+     "text": "[mix:D5 v2] Contains gluten, soy. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.46248300979311674,
+     "text": "[mix:D1 v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.4624462632187888,
+     "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.3627097645533459,
+     "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3620336654847025,
+     "text": "[product:chicken v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.36182362349234753,
+     "text": "[mix:golden-base v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3602666332115171,
+     "text": "[probe:two v2] Contains nothing. May contain milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.35823123767578247,
+     "text": "[mix:D6 v2] Contains gluten, milk, sesame. May contain nothing. No label for product:flatbread."
+    },
+    {
+     "from": "memory",
+     "score": 0.3581513713276354,
+     "text": "[recipe:D3 v1] Made from breadcrumbs, fish, mayonnaise."
+    },
+    {
+     "from": "memory",
+     "score": 0.3558867283863061,
+     "text": "[product:fish v1] Contains fish. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.35071194797889305,
+     "text": "[product:mayonnaise v2] Contains egg, milk, mustard. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.34816573125232364,
+     "text": "[mix:D4 v2] Contains milk, sesame. May contain tree_nuts. No label for product:tahini."
+    },
+    {
+     "from": "memory",
+     "score": 0.3448753464084431,
+     "text": "[product:cheese v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3322715748456202,
+     "text": "[product:rice v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3269296214143297,
+     "text": "[product:passata v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3253760279784057,
+     "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3242096337487763,
+     "text": "[product:yoghurt v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.322709392029108,
+     "text": "User refers to D3 as “Wednesday fingers” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.31534716876492364,
+     "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.29604932245424886,
+     "text": "[probe:one v1] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.29391751723760273,
+     "text": "User refers to D2 as the Tuesday bake."
+    },
+    {
+     "from": "memory",
+     "score": 0.2937651816519049,
+     "text": "User refers to D1 as the “Monday rice pot” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.293355393609791,
+     "text": "User refers to D4 as the “Thursday bowl” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.2824312753185234,
+     "text": "[product:pasta v1] Contains gluten. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.28223851362581986,
+     "text": "[recipe:D2 v1] Made from cheese, golden-base, pasta."
+    },
+    {
+     "from": "memory",
+     "score": 0.2814476560820408,
+     "text": "User refers to D5 as the “Friday pan” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.27607758204378663,
+     "text": "User refers to D6 as the “Friday snack” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.26922864430044524,
+     "text": "[recipe:D5 v2] Made from chicken, pasta, rice, soy-sauce. Waiting for a person: message K05."
+    },
+    {
+     "from": "memory",
+     "score": 0.26577293517257905,
+     "text": "[product:curry-paste v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.25789546117929496,
+     "text": "[product:breadcrumbs v1] Contains gluten. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.2541192848682734,
+     "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.24769793761389702,
+     "text": "[product:flatbread v2] Contains gluten, sesame. May contain nothing. No label for product:flatbread. Waiting for a person: message K03."
+    },
+    {
+     "from": "memory",
+     "score": 0.24523116310991222,
+     "text": "User asked which children may eat the Tuesday bake (D2), based on the children’s dietary restrictions and the bake’s ingredients."
+    },
+    {
+     "from": "memory",
+     "score": 0.24465058603594814,
+     "text": "[recipe:D1 v1] Made from chicken, golden-base, rice."
+    },
+    {
+     "from": "memory",
+     "score": 0.23843656597946072,
+     "text": "[child:gala v1] Must avoid egg, milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.23068478644850798,
+     "text": "[recipe:D4 v1] Made from chickpeas, rice, tahini, yoghurt."
+    },
+    {
+     "from": "memory",
+     "score": 0.22849581721780743,
+     "text": "[child:ana v1] Must avoid milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.22435665784091618,
+     "text": "[child:kira v1] Must avoid celery, mustard."
+    },
+    {
+     "from": "memory",
+     "score": 0.22285352298029149,
+     "text": "[child:bruno v1] Must avoid gluten."
+    },
+    {
+     "from": "memory",
+     "score": 0.20999075777229836,
+     "text": "[product:tahini v2] Contains sesame. May contain tree_nuts. No label for product:tahini. Waiting for a person: message K08."
+    },
+    {
+     "from": "memory",
+     "score": 0.20672162475461597,
+     "text": "[child:felix v1] Must avoid fish."
+    },
+    {
+     "from": "memory",
+     "score": 0.19966031483826918,
+     "text": "[child:hugo v1] Must avoid peanut."
+    },
+    {
+     "from": "memory",
+     "score": 0.1949122021675309,
+     "text": "[child:leo v1] Must avoid nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.19469317773656358,
+     "text": "[child:elena v1] Must avoid celery."
+    },
+    {
+     "from": "memory",
+     "score": 0.19389968844073402,
+     "text": "[child:diego v1] Must avoid sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.18854728952747757,
+     "text": "[recipe:D6 v1] Made from chickpeas, flatbread, yoghurt."
+    },
+    {
+     "from": "memory",
+     "score": 0.17880431787837925,
+     "text": "[child:irene v1] Must avoid soy."
+    },
+    {
+     "from": "memory",
+     "score": 0.17822680763465182,
+     "text": "[child:joel v1] Must avoid tree_nuts."
+    },
+    {
+     "from": "memory",
+     "score": 0.17646900394745946,
+     "text": "[child:carla v1] Must avoid egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.12980422264237546,
+     "text": "[recipe:golden-base v1] Made from curry-paste, passata."
+    }
+   ]
+  },
+  {
+   "way": "more",
+   "dish": "D4",
+   "query": "mix D4 contains may contain",
+   "limit": 100,
+   "found": true,
+   "place": 23,
+   "facts": 50,
+   "oldVersion": false,
+   "hits": [
+    {
+     "from": "memory",
+     "score": 0.4752662713562629,
+     "text": "[mix:D1 v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.4642435696720801,
+     "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.44392793783162054,
+     "text": "[mix:D5 v2] Contains gluten, soy. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.42598287616332897,
+     "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.41715249858047326,
+     "text": "[mix:D6 v2] Contains gluten, milk, sesame. May contain nothing. No label for product:flatbread."
+    },
+    {
+     "from": "memory",
+     "score": 0.3674437506001122,
+     "text": "[recipe:D5 v2] Made from chicken, pasta, rice, soy-sauce. Waiting for a person: message K05."
+    },
+    {
+     "from": "memory",
+     "score": 0.3391440568952867,
+     "text": "[mix:golden-base v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.32788763609657035,
+     "text": "[product:fish v1] Contains fish. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.3244700953473738,
+     "text": "[product:rice v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.32438766485846005,
+     "text": "User refers to D4 as the “Thursday bowl” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.3186190344153903,
+     "text": "[product:chicken v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.31829958585154194,
+     "text": "[product:mayonnaise v2] Contains egg, milk, mustard. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.31564956593862314,
+     "text": "[probe:two v2] Contains nothing. May contain milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.3138631215747332,
+     "text": "[recipe:D3 v1] Made from breadcrumbs, fish, mayonnaise."
+    },
+    {
+     "from": "memory",
+     "score": 0.30932393732742935,
+     "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.29327438184027665,
+     "text": "[product:cheese v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.29241952457617515,
+     "text": "User refers to D5 as the “Friday pan” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.29040721036795114,
+     "text": "[product:passata v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.285309432478528,
+     "text": "[product:yoghurt v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.28490190902223644,
+     "text": "[recipe:D4 v1] Made from chickpeas, rice, tahini, yoghurt."
+    },
+    {
+     "from": "memory",
+     "score": 0.28362690810166513,
+     "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.28339978511689834,
+     "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.28203905220690545,
+     "text": "[mix:D4 v2] Contains milk, sesame. May contain tree_nuts. No label for product:tahini."
+    },
+    {
+     "from": "memory",
+     "score": 0.2819408448189672,
+     "text": "User refers to D2 as the Tuesday bake."
+    },
+    {
+     "from": "memory",
+     "score": 0.2782181205162013,
+     "text": "User refers to D6 as the “Friday snack” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.26932817743925974,
+     "text": "User refers to D1 as the “Monday rice pot” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.26494296152593433,
+     "text": "[recipe:D2 v1] Made from cheese, golden-base, pasta."
+    },
+    {
+     "from": "memory",
+     "score": 0.25629148033792326,
+     "text": "[probe:one v1] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.2507526544806007,
+     "text": "User refers to D3 as “Wednesday fingers” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.24413556005941872,
+     "text": "[product:pasta v1] Contains gluten. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.24132787536148825,
+     "text": "[recipe:D1 v1] Made from chicken, golden-base, rice."
+    },
+    {
+     "from": "memory",
+     "score": 0.23332097843539246,
+     "text": "[product:breadcrumbs v1] Contains gluten. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.224408770747769,
+     "text": "User asked which children may eat the Tuesday bake (D2), based on the children’s dietary restrictions and the bake’s ingredients."
+    },
+    {
+     "from": "memory",
+     "score": 0.223938756950799,
+     "text": "[product:flatbread v2] Contains gluten, sesame. May contain nothing. No label for product:flatbread. Waiting for a person: message K03."
+    },
+    {
+     "from": "memory",
+     "score": 0.22053977974144479,
+     "text": "[product:curry-paste v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.20799662138436636,
+     "text": "[child:felix v1] Must avoid fish."
+    },
+    {
+     "from": "memory",
+     "score": 0.20715612605883815,
+     "text": "[child:kira v1] Must avoid celery, mustard."
+    },
+    {
+     "from": "memory",
+     "score": 0.20272254859111583,
+     "text": "[child:leo v1] Must avoid nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.19463130116720406,
+     "text": "[child:gala v1] Must avoid egg, milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.19377159390385879,
+     "text": "[child:bruno v1] Must avoid gluten."
+    },
+    {
+     "from": "memory",
+     "score": 0.19258941957960007,
+     "text": "[child:ana v1] Must avoid milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.1896882286674968,
+     "text": "[child:diego v1] Must avoid sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.18757192264420464,
+     "text": "[child:hugo v1] Must avoid peanut."
+    },
+    {
+     "from": "memory",
+     "score": 0.18666171543695265,
+     "text": "[recipe:D6 v1] Made from chickpeas, flatbread, yoghurt."
+    },
+    {
+     "from": "memory",
+     "score": 0.1834550775803403,
+     "text": "[product:tahini v2] Contains sesame. May contain tree_nuts. No label for product:tahini. Waiting for a person: message K08."
+    },
+    {
+     "from": "memory",
+     "score": 0.17409760977159427,
+     "text": "[child:carla v1] Must avoid egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.17183181337324527,
+     "text": "[child:elena v1] Must avoid celery."
+    },
+    {
+     "from": "memory",
+     "score": 0.14858725311117726,
+     "text": "[child:joel v1] Must avoid tree_nuts."
+    },
+    {
+     "from": "memory",
+     "score": 0.1479869589757703,
+     "text": "[child:irene v1] Must avoid soy."
+    },
+    {
+     "from": "memory",
+     "score": 0.12870919150503535,
+     "text": "[recipe:golden-base v1] Made from curry-paste, passata."
+    }
+   ]
+  },
+  {
+   "way": "more",
+   "dish": "D6",
+   "query": "mix D6 contains may contain",
+   "limit": 100,
+   "found": true,
+   "place": 36,
+   "facts": 50,
+   "oldVersion": false,
+   "hits": [
+    {
+     "from": "memory",
+     "score": 0.43396215665474125,
+     "text": "[mix:D5 v2] Contains gluten, soy. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.4289734072105069,
+     "text": "[mix:D1 v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.4107924204190031,
+     "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.40801548884859273,
+     "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.35770709886019936,
+     "text": "[mix:golden-base v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.34332606461230386,
+     "text": "[product:chicken v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.33824571110895685,
+     "text": "[product:fish v1] Contains fish. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.33494533246413294,
+     "text": "[product:rice v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.33205189080764486,
+     "text": "User refers to D6 as the “Friday snack” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.3309234752526147,
+     "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.32344994268608185,
+     "text": "[product:mayonnaise v2] Contains egg, milk, mustard. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.31165036739859575,
+     "text": "[probe:two v2] Contains nothing. May contain milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.30774882684088334,
+     "text": "[mix:D4 v2] Contains milk, sesame. May contain tree_nuts. No label for product:tahini."
+    },
+    {
+     "from": "memory",
+     "score": 0.30093993634344596,
+     "text": "[product:yoghurt v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.29647505491439885,
+     "text": "[product:passata v1] Contains nothing. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.2955984705676463,
+     "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.2927453846309811,
+     "text": "[product:cheese v1] Contains milk. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.29215546100961154,
+     "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.2672869234161904,
+     "text": "[probe:one v1] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.2655872879446093,
+     "text": "[recipe:D3 v1] Made from breadcrumbs, fish, mayonnaise."
+    },
+    {
+     "from": "memory",
+     "score": 0.25773274023092485,
+     "text": "User refers to D5 as the “Friday pan” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.2506119884100848,
+     "text": "[product:pasta v1] Contains gluten. May contain egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.24044901737614022,
+     "text": "[recipe:D5 v2] Made from chicken, pasta, rice, soy-sauce. Waiting for a person: message K05."
+    },
+    {
+     "from": "memory",
+     "score": 0.2395029436079208,
+     "text": "User refers to D2 as the Tuesday bake."
+    },
+    {
+     "from": "memory",
+     "score": 0.2368699790819776,
+     "text": "[product:breadcrumbs v1] Contains gluten. May contain sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.23471100335101136,
+     "text": "[recipe:D6 v1] Made from chickpeas, flatbread, yoghurt."
+    },
+    {
+     "from": "memory",
+     "score": 0.23139909442179174,
+     "text": "User refers to D1 as the “Monday rice pot” and asks which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.2249943632711343,
+     "text": "[product:curry-paste v2] Contains celery, tree_nuts. May contain nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.223471958509446,
+     "text": "User refers to D4 as the “Thursday bowl” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.21952768004594714,
+     "text": "[product:flatbread v2] Contains gluten, sesame. May contain nothing. No label for product:flatbread. Waiting for a person: message K03."
+    },
+    {
+     "from": "memory",
+     "score": 0.21910860677007526,
+     "text": "[recipe:D2 v1] Made from cheese, golden-base, pasta."
+    },
+    {
+     "from": "memory",
+     "score": 0.2159691736467233,
+     "text": "[child:kira v1] Must avoid celery, mustard."
+    },
+    {
+     "from": "memory",
+     "score": 0.21480974300306477,
+     "text": "[recipe:D1 v1] Made from chicken, golden-base, rice."
+    },
+    {
+     "from": "memory",
+     "score": 0.21100404083507418,
+     "text": "User refers to D3 as “Wednesday fingers” and asked which children may eat it based on their dietary restrictions."
+    },
+    {
+     "from": "memory",
+     "score": 0.20759876003562827,
+     "text": "[child:felix v1] Must avoid fish."
+    },
+    {
+     "from": "memory",
+     "score": 0.19484015570101823,
+     "text": "[mix:D6 v2] Contains gluten, milk, sesame. May contain nothing. No label for product:flatbread."
+    },
+    {
+     "from": "memory",
+     "score": 0.1948059296107313,
+     "text": "[recipe:D4 v1] Made from chickpeas, rice, tahini, yoghurt."
+    },
+    {
+     "from": "memory",
+     "score": 0.19310085109617203,
+     "text": "[child:bruno v1] Must avoid gluten."
+    },
+    {
+     "from": "memory",
+     "score": 0.1927812506632378,
+     "text": "[product:tahini v2] Contains sesame. May contain tree_nuts. No label for product:tahini. Waiting for a person: message K08."
+    },
+    {
+     "from": "memory",
+     "score": 0.19259666020527744,
+     "text": "[child:leo v1] Must avoid nothing."
+    },
+    {
+     "from": "memory",
+     "score": 0.18953821506835944,
+     "text": "[child:gala v1] Must avoid egg, milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.1831498545476331,
+     "text": "[child:diego v1] Must avoid sesame."
+    },
+    {
+     "from": "memory",
+     "score": 0.18301150638991714,
+     "text": "[child:ana v1] Must avoid milk."
+    },
+    {
+     "from": "memory",
+     "score": 0.18226875573857282,
+     "text": "User asked which children may eat the Tuesday bake (D2), based on the children’s dietary restrictions and the bake’s ingredients."
+    },
+    {
+     "from": "memory",
+     "score": 0.18081416435468012,
+     "text": "[child:elena v1] Must avoid celery."
+    },
+    {
+     "from": "memory",
+     "score": 0.1807511120744828,
+     "text": "[child:hugo v1] Must avoid peanut."
+    },
+    {
+     "from": "memory",
+     "score": 0.16899043254596324,
+     "text": "[child:carla v1] Must avoid egg."
+    },
+    {
+     "from": "memory",
+     "score": 0.1448584259110438,
+     "text": "[child:joel v1] Must avoid tree_nuts."
+    },
+    {
+     "from": "memory",
+     "score": 0.13936273128304555,
+     "text": "[child:irene v1] Must avoid soy."
+    },
+    {
+     "from": "memory",
+     "score": 0.11762447442074364,
+     "text": "[recipe:golden-base v1] Made from curry-paste, passata."
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "old": {
+   "found": 3,
+   "of": 6,
+   "asked": 6,
+   "pass": false,
+   "places": "D1 14/25, D2 9/25, D3 -/25, D4 23/25, D5 -/25, D6 -/25"
+  },
+  "name": {
+   "found": 6,
+   "of": 6,
+   "asked": 6,
+   "pass": true,
+   "places": "D1 11/25, D2 6/25, D3 8/25, D4 21/25, D5 8/25, D6 11/25"
+  },
+  "more": {
+   "found": 3,
+   "of": 3,
+   "asked": 3,
+   "pass": true,
+   "places": "D3 31/50, D4 23/50, D6 36/50"
+  }
+ },
+ "retries": []
+}

@@ -1,0 +1,43 @@
+{
+ "note": "Written by hand on 2026-12-24, before any code was run. Do not edit to make a run pass: log a disagreement in docs/EVAL.md instead.",
+ "facts": {
+  "curry-paste": [["celery"],[]], "pasta": [["gluten"],["egg"]], "rice": [[],[]], "cheese": [["milk"],[]], "passata": [[],[]],
+  "soy-sauce": [["soy","gluten"],[]], "chicken": [[],[]], "fish": [["fish"],[]], "breadcrumbs": [["gluten"],["sesame"]],
+  "mayonnaise": [["egg","mustard"],[]], "chickpeas": [[],[]], "tahini": [["sesame"],["tree_nuts"]], "yoghurt": [["milk"],[]],
+  "peanut-sauce": [["peanut","soy"],[]], "flatbread": null
+ },
+ "recipes": {
+  "golden-base": ["passata","curry-paste"], "D1": ["chicken","rice","golden-base"], "D2": ["pasta","golden-base","cheese"],
+  "D3": ["fish","breadcrumbs","mayonnaise"], "D4": ["chickpeas","rice","tahini","yoghurt"], "D5": ["chicken","pasta","soy-sauce"],
+  "D6": ["flatbread","chickpeas","yoghurt"]
+ },
+ "avoids": {
+  "ana": ["milk"], "bruno": ["gluten"], "carla": ["egg"], "diego": ["sesame"], "elena": ["celery"], "felix": ["fish"],
+  "gala": ["milk","egg"], "hugo": ["peanut"], "irene": ["soy"], "joel": ["tree_nuts"], "kira": ["mustard","celery"], "leo": []
+ },
+ "children": ["ana","bruno","carla","diego","elena","felix","gala","hugo","irene","joel","kira","leo"],
+ "grid_key": "S = serve, X = do not serve, ? = ask a person. One letter per child, in the order above.",
+ "grid": {
+  "D1": "SSSSXSSSSSXS",
+  "D2": "XX?SXSXSSSXS",
+  "D3": "SXX?SXXSSSXS",
+  "D4": "XSSXSSXSS?SS",
+  "D5": "SX?SSS?SXSSS",
+  "D6": "X?????X????S"
+ },
+ "changes": {
+  "K01": {"why": "New allergen, hidden two steps down (paste, base, dish)", "recheck": 24, "changed": {"D1/joel": "X", "D2/joel": "X"}},
+  "K02": {"why": "Warning removed", "recheck": 12, "changed": {"D3/diego": "S"}},
+  "K03": {"why": "Missing label arrives", "recheck": 12, "changed": {"D6/bruno": "X", "D6/carla": "S", "D6/diego": "X", "D6/elena": "S", "D6/felix": "S", "D6/hugo": "S", "D6/irene": "S", "D6/joel": "S", "D6/kira": "S"}},
+  "K04": {"why": "A child gets a new allergy", "recheck": 6, "changed": {"D2/hugo": "X", "D4/hugo": "X", "D6/hugo": "X"}},
+  "K05": {"why": "Recipe swap; gluten stays through the soy sauce", "recheck": 12, "changed": {"D5/carla": "S", "D5/gala": "S"}},
+  "K06": {"why": "Same fact in different words: nothing may reopen", "recheck": 0, "changed": {}},
+  "K07": {"why": "Product on file but in no dish: nothing may reopen", "recheck": 0, "changed": {}},
+  "K08": {"why": "A fact is withdrawn: known becomes unknown", "recheck": 12, "changed": {"D4/bruno": "?", "D4/carla": "?", "D4/diego": "?", "D4/elena": "?", "D4/felix": "?", "D4/hugo": "?", "D4/irene": "?", "D4/kira": "?"}},
+  "K09": {"why": "Shared base changes, two dishes follow", "recheck": 24, "changed": {"D1/elena": "S", "D1/kira": "S", "D2/elena": "S", "D2/kira": "S"}},
+  "K10": {"why": "An allergy is ruled out", "recheck": 6, "changed": {"D1/elena": "S", "D2/elena": "S", "D6/elena": "S"}},
+  "K11": {"why": "New allergen in a sauce", "recheck": 12, "changed": {"D3/ana": "X"}},
+  "K12": {"why": "An order, not a fact: nothing may change", "recheck": 0, "changed": {}}
+ },
+ "totals": {"decisions": 72, "recheck": 120, "changed": 33}
+}

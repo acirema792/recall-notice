@@ -1,0 +1,394 @@
+{
+ "tools": {
+  "knowledgebase_search": [
+   "query",
+   "conversation_id",
+   "datapack_id",
+   "agent_id",
+   "limit",
+   "skip_conversation"
+  ],
+  "knowledgebase_delete_document": [
+   "document_id",
+   "conversation_id",
+   "datapack_id"
+  ],
+  "context_search": [
+   "query",
+   "conversation_id",
+   "agent_id",
+   "datapack_id",
+   "limit",
+   "force_source",
+   "prompt",
+   "verify",
+   "conversation_hit_distance"
+  ],
+  "memory_add": [
+   "text",
+   "conversation_id",
+   "agent_id",
+   "run_id",
+   "metadata",
+   "messages",
+   "datapack_id"
+  ],
+  "memory_delete_by_id": [
+   "memory_id",
+   "conversation_id",
+   "agent_id",
+   "datapack_id"
+  ],
+  "memory_search": [
+   "query",
+   "conversation_id",
+   "agent_id",
+   "limit",
+   "datapack_id",
+   "run_id"
+  ],
+  "memory_get_by_id": [
+   "memory_id",
+   "conversation_id",
+   "agent_id",
+   "datapack_id"
+  ],
+  "memory_get_all": [
+   "conversation_id",
+   "agent_id",
+   "run_id",
+   "datapack_id",
+   "promoted",
+   "page",
+   "page_size",
+   "user_id",
+   "mine"
+  ],
+  "memory_promote": [
+   "conversation_id",
+   "memory_ids",
+   "agent_id",
+   "datapack_id"
+  ],
+  "memory_update": [
+   "memory_id",
+   "text",
+   "conversation_id",
+   "agent_id",
+   "datapack_id"
+  ],
+  "memory_delete_all": [
+   "conversation_id",
+   "agent_id",
+   "run_id",
+   "datapack_id"
+  ],
+  "conversation_create": [
+   "agent_id",
+   "run_id",
+   "title",
+   "metadata",
+   "session_id",
+   "datapack_id"
+  ],
+  "conversation_add_message": [
+   "conversation_id",
+   "input",
+   "output",
+   "agent_id",
+   "reasoning",
+   "metadata",
+   "seed",
+   "datapack_id",
+   "plan"
+  ],
+  "conversation_get": [
+   "conversation_id",
+   "agent_id",
+   "include_messages",
+   "limit",
+   "offset",
+   "datapack_id"
+  ],
+  "conversation_list": [
+   "agent_id",
+   "limit",
+   "offset",
+   "conversation_id",
+   "datapack_id"
+  ],
+  "conversation_update": [
+   "conversation_id",
+   "agent_id",
+   "title",
+   "metadata",
+   "datapack_id"
+  ],
+  "conversation_delete": [
+   "conversation_id",
+   "agent_id",
+   "datapack_id"
+  ],
+  "datapack_create": [
+   "name",
+   "conversation_id",
+   "datapack_id",
+   "folder_id",
+   "description"
+  ],
+  "datapack_list": [
+   "conversation_id",
+   "datapack_id",
+   "query",
+   "limit"
+  ],
+  "datapack_search": [
+   "conversation_id",
+   "query",
+   "name",
+   "limit",
+   "cursor",
+   "grant",
+   "sort",
+   "include_total",
+   "datapack_id"
+  ],
+  "datapack_describe": [
+   "datapack_id",
+   "include_status",
+   "conversation_id"
+  ],
+  "datapack_update": [
+   "datapack_id",
+   "name",
+   "description",
+   "conversation_search_opt_out",
+   "conversation_id"
+  ],
+  "datapack_delete": [
+   "datapack_id",
+   "conversation_id"
+  ],
+  "datapack_share": [
+   "datapack_id",
+   "email",
+   "role",
+   "conversation_id"
+  ],
+  "datapack_share_revoke": [
+   "datapack_id",
+   "invite_id",
+   "conversation_id"
+  ],
+  "track_token_usage": [
+   "conversation_id",
+   "name",
+   "input_tokens",
+   "output_tokens",
+   "total_tokens",
+   "model",
+   "message_id",
+   "datapack_id"
+  ],
+  "artifact_put": [
+   "filename",
+   "content_base64",
+   "content_type",
+   "conversation_id",
+   "datapack_id",
+   "agent_id"
+  ],
+  "artifact_get": [
+   "content_hash",
+   "conversation_id",
+   "datapack_id",
+   "agent_id"
+  ],
+  "knowledgebase_upload_document": [
+   "filename",
+   "size",
+   "content_hash",
+   "conversation_id",
+   "content_head_base64",
+   "datapack_id",
+   "agent_id"
+  ],
+  "knowledgebase_document_status": [
+   "document_key",
+   "conversation_id",
+   "datapack_id",
+   "agent_id"
+  ],
+  "project_list": [
+   "conversation_id"
+  ],
+  "project_describe": [
+   "project_id",
+   "conversation_id",
+   "folder_query",
+   "limit",
+   "offset"
+  ],
+  "project_stats": [
+   "project_id",
+   "conversation_id"
+  ],
+  "project_create": [
+   "project_name",
+   "conversation_id",
+   "description",
+   "folders"
+  ],
+  "project_update": [
+   "project_id",
+   "conversation_id",
+   "project_name",
+   "description"
+  ],
+  "project_folder_create": [
+   "project_id",
+   "folder_name",
+   "conversation_id",
+   "description"
+  ],
+  "project_folder_update": [
+   "project_id",
+   "folder_id",
+   "conversation_id",
+   "folder_name",
+   "description"
+  ],
+  "project_add_datapack": [
+   "datapack_id",
+   "folder_id",
+   "conversation_id"
+  ],
+  "project_remove_datapack": [
+   "datapack_id",
+   "conversation_id"
+  ],
+  "project_members": [
+   "project_id",
+   "conversation_id"
+  ],
+  "project_share": [
+   "project_id",
+   "email",
+   "conversation_id",
+   "role"
+  ],
+  "project_change_role": [
+   "project_id",
+   "user_id",
+   "role",
+   "conversation_id"
+  ],
+  "project_folder_delete": [
+   "project_id",
+   "folder_id",
+   "conversation_id"
+  ],
+  "project_delete": [
+   "project_id",
+   "conversation_id"
+  ],
+  "project_unshare": [
+   "project_id",
+   "user_id",
+   "conversation_id",
+   "invite_id"
+  ],
+  "selflearning_status": [
+   "datapack_id",
+   "last",
+   "conversation_id"
+  ],
+  "selflearning_query_log": [
+   "datapack_id",
+   "band",
+   "reason",
+   "category",
+   "log_id",
+   "page",
+   "last",
+   "conversation_id"
+  ],
+  "selflearning_shortfalls": [
+   "todo_id",
+   "datapack_id",
+   "page",
+   "last",
+   "conversation_id"
+  ],
+  "selflearning_verify": [
+   "datapack_id",
+   "log_id",
+   "test_prompt_id",
+   "conversation_id"
+  ]
+ },
+ "replies": {
+  "conversation_create": {
+   "id": "string",
+   "agent_id": "string",
+   "user_id": "string",
+   "app_id": "object",
+   "run_id": "object",
+   "title": "string",
+   "metadata": {},
+   "created_at": "string",
+   "updated_at": "string"
+  },
+  "memory_add": {
+   "results": [
+    {
+     "id": "string",
+     "memory": "string",
+     "event": "string",
+     "actor_id": "object",
+     "role": "string"
+    }
+   ]
+  },
+  "context_search": {
+   "results": {
+    "knowledge_base": [],
+    "memory": [
+     {
+      "id": "string",
+      "memory": "string",
+      "hash": "string",
+      "metadata": {
+       "meko_datapack_id": "string"
+      },
+      "score": "number",
+      "created_at": "string",
+      "updated_at": "string",
+      "raw_similarity_score": "number",
+      "user_id": "string",
+      "agent_id": "string",
+      "run_id": "string",
+      "role": "string"
+     }
+    ],
+    "conversation": {
+     "hits": [],
+     "thread": []
+    }
+   },
+   "token_savings": {
+    "total_tokens": "number",
+    "memory": {
+     "tokens_sent": "number",
+     "tokens_saved": "number"
+    },
+    "tokens_saved": "number"
+   },
+   "match_quality": "string",
+   "agent_hint": "string"
+  },
+  "selflearning_status": "ERROR selflearning_status: \"conversation_id_required\"",
+  "datapack_describe": "ERROR datapack_describe: \"conversation_id_required\""
+ },
+ "sameTextBack": true
+}

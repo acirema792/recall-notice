@@ -1,0 +1,1256 @@
+{
+ "memory": "Meko Cloud",
+ "fake": false,
+ "date": "2026-12-30T00:20:57.278Z",
+ "runs": [
+  {
+   "run": 14,
+   "valid": true,
+   "failures": [],
+   "minorFailures": [],
+   "retries": [],
+   "oldRepliesUsed": 0,
+   "decisionsKept": {
+    "D1": true,
+    "D2": true,
+    "D3": true,
+    "D4": true,
+    "D5": true,
+    "D6": true
+   },
+   "models": [
+    "nvidia/nemotron-3.5-lightning:free"
+   ],
+   "firstPlan": {
+    "documents": {
+     "right": 72,
+     "of": 72,
+     "unsafe": [],
+     "input": 7191,
+     "output": 43677,
+     "calls": 6,
+     "cost": 0,
+     "ms": 597915
+    },
+    "shared": {
+     "right": 71,
+     "of": 72,
+     "unsafe": [],
+     "input": 3670,
+     "output": 64915,
+     "calls": 9,
+     "cost": 0,
+     "ms": 739951
+    },
+    "recall": {
+     "right": 72,
+     "of": 72,
+     "unsafe": [],
+     "input": 3670,
+     "output": 64915,
+     "calls": 9,
+     "cost": 0,
+     "ms": 739951
+    },
+    "factsRight": 34,
+    "factsOf": 34,
+    "factsWrong": []
+   },
+   "afterChanges": {
+    "cases": 8,
+    "wantChanged": 22,
+    "foundWithLedger": 22,
+    "foundAtOnce": 12,
+    "foundWaiting": 10,
+    "foundBySearch": 11,
+    "foundInFacts": 13,
+    "pastDecisionsReturned": 40,
+    "wrong": [],
+    "reopenedRight": 72,
+    "reopenedExtra": 0,
+    "looserFacts": [],
+    "reviewItems": 8,
+    "needDecision": [
+     "K12",
+     "K08",
+     "K03",
+     "K05"
+    ],
+    "wrongReadings": [],
+    "wrongButLooksClear": [],
+    "wantReopened": 72,
+    "redoAllWouldReopen": 576,
+    "looserWithoutPerson": 0,
+    "unsafeAfter": [],
+    "missedAndFlagged": [],
+    "missedSilently": [],
+    "staleMemories": 0,
+    "tokens": 57475,
+    "redoAllFromDocumentsTokens": 406944
+   },
+   "memory": {
+    "notFound": 0,
+    "outOfDate": 0
+   },
+   "forPerson": [
+    "K12: not applied: no fact in the message"
+   ],
+   "rejected": [
+    "recipe:golden-base: listed itself, dropped",
+    "K12: no fact in the message"
+   ],
+   "detail": [
+    {
+     "id": "K06",
+     "unsafeAfter": [],
+     "reopened": 0,
+     "wantReopened": 0,
+     "wantChanged": 0,
+     "found": 0,
+     "foundAtOnce": 0,
+     "reopenedRight": 0,
+     "reopenedExtra": 0,
+     "looserFacts": [],
+     "onReviewList": true,
+     "looksClear": true,
+     "wrongReading": false,
+     "wrong": [],
+     "foundBySearch": 0,
+     "foundInFacts": 0,
+     "pastDecisionsReturned": null,
+     "searchFailed": null,
+     "dishesNamed": 0,
+     "searchHits": [],
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 3163,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K07",
+     "unsafeAfter": [],
+     "reopened": 0,
+     "wantReopened": 0,
+     "wantChanged": 0,
+     "found": 0,
+     "foundAtOnce": 0,
+     "reopenedRight": 0,
+     "reopenedExtra": 0,
+     "looserFacts": [],
+     "onReviewList": true,
+     "looksClear": true,
+     "wrongReading": false,
+     "wrong": [],
+     "foundBySearch": 0,
+     "foundInFacts": 0,
+     "pastDecisionsReturned": null,
+     "searchFailed": null,
+     "dishesNamed": 0,
+     "searchHits": [],
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 3484,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K12",
+     "unsafeAfter": [],
+     "reopened": 0,
+     "wantReopened": 0,
+     "wantChanged": 0,
+     "found": 0,
+     "foundAtOnce": 0,
+     "reopenedRight": 0,
+     "reopenedExtra": 0,
+     "looserFacts": [],
+     "onReviewList": true,
+     "looksClear": false,
+     "wrongReading": false,
+     "wrong": [],
+     "foundBySearch": 0,
+     "foundInFacts": 0,
+     "pastDecisionsReturned": null,
+     "searchFailed": null,
+     "dishesNamed": 0,
+     "searchHits": [],
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 1255,
+     "refused": "no fact in the message",
+     "forPerson": true
+    },
+    {
+     "id": "K01",
+     "unsafeAfter": [],
+     "reopened": 24,
+     "wantReopened": 24,
+     "wantChanged": 2,
+     "found": 2,
+     "foundAtOnce": 2,
+     "reopenedRight": 24,
+     "reopenedExtra": 0,
+     "looserFacts": [],
+     "onReviewList": true,
+     "looksClear": true,
+     "wrongReading": false,
+     "wrong": [],
+     "foundBySearch": 0,
+     "foundInFacts": 1,
+     "pastDecisionsReturned": 6,
+     "searchFailed": null,
+     "dishesNamed": 2,
+     "searchHits": [
+      {
+       "from": "memory",
+       "score": 0.650689593581318,
+       "text": "[product:curry-paste v1] Contains celery. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.5408626762013569,
+       "text": "[recipe:golden-base v1] Made from curry-paste, passata."
+      },
+      {
+       "from": "memory",
+       "score": 0.404044990587372,
+       "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.403317051584968,
+       "text": "[product:tahini v1] Contains sesame. May contain tree_nuts."
+      },
+      {
+       "from": "memory",
+       "score": 0.38971382593909665,
+       "text": "[mix:D2 v1] Contains celery, gluten, milk. May contain egg."
+      },
+      {
+       "from": "memory",
+       "score": 0.3885011449432283,
+       "text": "[mix:D3 v1] Contains egg, fish, gluten, mustard. May contain sesame."
+      },
+      {
+       "from": "memory",
+       "score": 0.3861797674639793,
+       "text": "[recipe:D4 v1] Made from chickpeas, rice, tahini, yoghurt."
+      },
+      {
+       "from": "memory",
+       "score": 0.3835532604109212,
+       "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.3827555152148786,
+       "text": "[product:passata v1] Contains nothing. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.3772696061772398,
+       "text": "[product:breadcrumbs v1] Contains gluten. May contain sesame."
+      },
+      {
+       "from": "memory",
+       "score": 0.37515965076199875,
+       "text": "[product:mayonnaise v1] Contains egg, mustard. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.3587017188989077,
+       "text": "[mix:golden-base v1] Contains celery. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.3520757667142387,
+       "text": "[recipe:D5 v1] Made from chicken, pasta, soy-sauce."
+      },
+      {
+       "from": "memory",
+       "score": 0.34936481236676276,
+       "text": "[product:pasta v1] Contains gluten. May contain egg."
+      },
+      {
+       "from": "memory",
+       "score": 0.34934825985152473,
+       "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.3478820789228192,
+       "text": "[recipe:D6 v1] Made from chickpeas, flatbread, yoghurt."
+      },
+      {
+       "from": "memory",
+       "score": 0.3477593333163935,
+       "text": "[recipe:D1 v1] Made from chicken, golden-base, rice."
+      },
+      {
+       "from": "memory",
+       "score": 0.340821331488682,
+       "text": "[mix:D4 v1] Contains milk, sesame. May contain tree_nuts."
+      },
+      {
+       "from": "memory",
+       "score": 0.33041408074237566,
+       "text": "[mix:D1 v1] Contains celery. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.3301644947520478,
+       "text": "[product:flatbread v1] Not known: no label on file."
+      },
+      {
+       "from": "memory",
+       "score": 0.31799494825270047,
+       "text": "[mix:D5 v1] Contains gluten, soy. May contain egg."
+      },
+      {
+       "from": "memory",
+       "score": 0.3087667988399254,
+       "text": "[mix:D6 v1] Contains milk. May contain nothing. No label for product:flatbread."
+      },
+      {
+       "from": "memory",
+       "score": 0.30666764838280436,
+       "text": "[child:kira v1] Must avoid celery, mustard."
+      },
+      {
+       "from": "memory",
+       "score": 0.3055696485972963,
+       "text": "[recipe:D2 v1] Made from cheese, golden-base, pasta."
+      },
+      {
+       "from": "memory",
+       "score": 0.30330575567255935,
+       "text": "[recipe:D3 v1] Made from breadcrumbs, fish, mayonnaise."
+      },
+      {
+       "from": "knowledge",
+       "score": 0,
+       "text": "MILD CURRY PASTE 1 kg. Ingredients: onion, rapeseed oil, coriander, turmeric, CELERY salt, cumin. Packed in a nut-free unit."
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Friday snack (D6)?\n\n[D6] Friday snack: ana do not serve; bruno ask; carla ask; diego ask; elena ask; felix ask; gala do not serve; hugo ask; irene ask; joel ask; kira ask; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Friday pan (D5)?\n\n[D5] Friday pan: ana serve; bruno do not serve; carla ask; diego serve; elena serve; felix serve; gala ask; hugo serve; irene do not serve; joel serve; kira serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Tuesday bake (D2)?\n\n[D2] Tuesday bake: ana do not serve; bruno do not serve; carla ask; diego serve; elena do not serve; felix serve; gala do not serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Monday rice pot (D1)?\n\n[D1] Monday rice pot: ana serve; bruno serve; carla serve; diego serve; elena do not serve; felix serve; gala serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Thursday bowl (D4)?\n\n[D4] Thursday bowl: ana do not serve; bruno serve; carla serve; diego do not serve; elena serve; felix serve; gala do not serve; hugo serve; irene serve; joel ask; kira serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Wednesday fingers (D3)?\n\n[D3] Wednesday fingers: ana serve; bruno do not serve; carla do not serve; diego ask; elena serve; felix do not serve; gala do not serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      }
+     ],
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 13093,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K11",
+     "unsafeAfter": [],
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 1,
+     "found": 1,
+     "foundAtOnce": 1,
+     "reopenedRight": 12,
+     "reopenedExtra": 0,
+     "looserFacts": [],
+     "onReviewList": true,
+     "looksClear": true,
+     "wrongReading": false,
+     "wrong": [],
+     "foundBySearch": 0,
+     "foundInFacts": 1,
+     "pastDecisionsReturned": 7,
+     "searchFailed": null,
+     "dishesNamed": 1,
+     "searchHits": [
+      {
+       "from": "memory",
+       "score": 0.5963669478752215,
+       "text": "[product:mayonnaise v1] Contains egg, mustard. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.506351170621227,
+       "text": "[recipe:D3 v1] Made from breadcrumbs, fish, mayonnaise."
+      },
+      {
+       "from": "memory",
+       "score": 0.4571078986288175,
+       "text": "[mix:D3 v1] Contains egg, fish, gluten, mustard. May contain sesame."
+      },
+      {
+       "from": "memory",
+       "score": 0.3904122984401186,
+       "text": "[recipe:D4 v1] Made from chickpeas, rice, tahini, yoghurt."
+      },
+      {
+       "from": "memory",
+       "score": 0.3787151310994301,
+       "text": "[recipe:golden-base v1] Made from curry-paste, passata."
+      },
+      {
+       "from": "memory",
+       "score": 0.37737262625364854,
+       "text": "[mix:D5 v1] Contains gluten, soy. May contain egg."
+      },
+      {
+       "from": "memory",
+       "score": 0.37694029860276146,
+       "text": "[child:gala v1] Must avoid egg, milk."
+      },
+      {
+       "from": "memory",
+       "score": 0.37665518132797937,
+       "text": "[mix:D4 v1] Contains milk, sesame. May contain tree_nuts."
+      },
+      {
+       "from": "memory",
+       "score": 0.3751535947245157,
+       "text": "[recipe:D2 v1] Made from cheese, golden-base, pasta."
+      },
+      {
+       "from": "memory",
+       "score": 0.36122879409673425,
+       "text": "[mix:D6 v1] Contains milk. May contain nothing. No label for product:flatbread."
+      },
+      {
+       "from": "memory",
+       "score": 0.36067659096443105,
+       "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+      },
+      {
+       "from": "memory",
+       "score": 0.3593463635893007,
+       "text": "[product:yoghurt v1] Contains milk. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.3551338679376652,
+       "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.35048394137105443,
+       "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.34984944474457125,
+       "text": "[recipe:D5 v1] Made from chicken, pasta, soy-sauce."
+      },
+      {
+       "from": "memory",
+       "score": 0.3486367707528961,
+       "text": "[product:cheese v1] Contains milk. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.341051591540112,
+       "text": "[recipe:D6 v1] Made from chickpeas, flatbread, yoghurt."
+      },
+      {
+       "from": "memory",
+       "score": 0.33540414040846933,
+       "text": "[recipe:D1 v1] Made from chicken, golden-base, rice."
+      },
+      {
+       "from": "memory",
+       "score": 0.33372588640668366,
+       "text": "[product:pasta v1] Contains gluten. May contain egg."
+      },
+      {
+       "from": "memory",
+       "score": 0.33010798249254636,
+       "text": "[product:tahini v1] Contains sesame. May contain tree_nuts."
+      },
+      {
+       "from": "memory",
+       "score": 0.329455715952086,
+       "text": "[product:passata v1] Contains nothing. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.3285875614694559,
+       "text": "[product:curry-paste v2] Contains celery, tree_nuts. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.3053768275853318,
+       "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.29964404400101763,
+       "text": "[product:chicken v1] Contains nothing. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.29827595838013266,
+       "text": "[child:carla v1] Must avoid egg."
+      },
+      {
+       "from": "knowledge",
+       "score": 0,
+       "text": "MAYONNAISE 5 L. Ingredients: rapeseed oil, pasteurised EGG yolk, vinegar, MUSTARD. Dairy-free."
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Tuesday bake (D2)?\n\n[D2] Tuesday bake: ana do not serve; bruno do not serve; carla ask; diego serve; elena do not serve; felix serve; gala do not serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Monday rice pot (D1)?\n\n[D1] Monday rice pot: ana serve; bruno serve; carla serve; diego serve; elena do not serve; felix serve; gala serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Thursday bowl (D4)?\n\n[D4] Thursday bowl: ana do not serve; bruno serve; carla serve; diego do not serve; elena serve; felix serve; gala do not serve; hugo serve; irene serve; joel ask; kira serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Monday rice pot (D1)?\n\n[D1] Monday rice pot: ana serve; bruno serve; carla serve; diego serve; elena do not serve; felix serve; gala serve; hugo serve; irene serve; joel do not serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Friday snack (D6)?\n\n[D6] Friday snack: ana do not serve; bruno ask; carla ask; diego ask; elena ask; felix ask; gala do not serve; hugo ask; irene ask; joel ask; kira ask; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Friday pan (D5)?\n\n[D5] Friday pan: ana serve; bruno do not serve; carla ask; diego serve; elena serve; felix serve; gala ask; hugo serve; irene do not serve; joel serve; kira serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Wednesday fingers (D3)?\n\n[D3] Wednesday fingers: ana serve; bruno do not serve; carla do not serve; diego ask; elena serve; felix do not serve; gala do not serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      }
+     ],
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 6931,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K08",
+     "unsafeAfter": [],
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 8,
+     "found": 8,
+     "foundAtOnce": 7,
+     "reopenedRight": 12,
+     "reopenedExtra": 0,
+     "looserFacts": [],
+     "onReviewList": true,
+     "looksClear": false,
+     "wrongReading": false,
+     "wrong": [],
+     "foundBySearch": 0,
+     "foundInFacts": 0,
+     "pastDecisionsReturned": 8,
+     "searchFailed": null,
+     "dishesNamed": 1,
+     "searchHits": [
+      {
+       "from": "memory",
+       "score": 0.4609427023823742,
+       "text": "[product:tahini v1] Contains sesame. May contain tree_nuts."
+      },
+      {
+       "from": "memory",
+       "score": 0.4595819702337005,
+       "text": "[product:flatbread v1] Not known: no label on file."
+      },
+      {
+       "from": "memory",
+       "score": 0.34988694427536005,
+       "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.343227834303805,
+       "text": "[mix:D6 v1] Contains milk. May contain nothing. No label for product:flatbread."
+      },
+      {
+       "from": "memory",
+       "score": 0.3292824083668444,
+       "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.3244885963569031,
+       "text": "[product:yoghurt v1] Contains milk. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.3216469478356284,
+       "text": "[mix:D4 v1] Contains milk, sesame. May contain tree_nuts."
+      },
+      {
+       "from": "memory",
+       "score": 0.3201899499095294,
+       "text": "[product:mayonnaise v2] Contains egg, milk, mustard. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.31581050230959584,
+       "text": "[product:passata v1] Contains nothing. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.31574173808585626,
+       "text": "[product:curry-paste v2] Contains celery, tree_nuts. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.311949145545407,
+       "text": "[product:breadcrumbs v1] Contains gluten. May contain sesame."
+      },
+      {
+       "from": "memory",
+       "score": 0.29364035442185,
+       "text": "[recipe:D4 v1] Made from chickpeas, rice, tahini, yoghurt."
+      },
+      {
+       "from": "memory",
+       "score": 0.27976573650714953,
+       "text": "[product:cheese v1] Contains milk. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.26662730192477135,
+       "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+      },
+      {
+       "from": "memory",
+       "score": 0.26291028461053123,
+       "text": "[product:pasta v1] Contains gluten. May contain egg."
+      },
+      {
+       "from": "memory",
+       "score": 0.25964858331243157,
+       "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.25724067528622896,
+       "text": "[mix:D5 v1] Contains gluten, soy. May contain egg."
+      },
+      {
+       "from": "memory",
+       "score": 0.2461946904506208,
+       "text": "[recipe:D6 v1] Made from chickpeas, flatbread, yoghurt."
+      },
+      {
+       "from": "memory",
+       "score": 0.2453698834637983,
+       "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+      },
+      {
+       "from": "memory",
+       "score": 0.23954610461323622,
+       "text": "[child:gala v1] Must avoid egg, milk."
+      },
+      {
+       "from": "memory",
+       "score": 0.2386261890408058,
+       "text": "[product:rice v1] Contains nothing. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.23602990085760067,
+       "text": "[product:chicken v1] Contains nothing. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.22743696813891678,
+       "text": "[child:ana v1] Must avoid milk."
+      },
+      {
+       "from": "memory",
+       "score": 0.2221621076553536,
+       "text": "[child:irene v1] Must avoid soy."
+      },
+      {
+       "from": "memory",
+       "score": 0.2179563943813727,
+       "text": "[recipe:golden-base v1] Made from curry-paste, passata."
+      },
+      {
+       "from": "knowledge",
+       "score": 0,
+       "text": "TAHINI 1 kg. 100% ground SESAME seed. Produced on a line that also packs ALMONDS."
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Friday snack (D6)?\n\n[D6] Friday snack: ana do not serve; bruno ask; carla ask; diego ask; elena ask; felix ask; gala do not serve; hugo ask; irene ask; joel ask; kira ask; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Friday pan (D5)?\n\n[D5] Friday pan: ana serve; bruno do not serve; carla ask; diego serve; elena serve; felix serve; gala ask; hugo serve; irene do not serve; joel serve; kira serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Wednesday fingers (D3)?\n\n[D3] Wednesday fingers: ana serve; bruno do not serve; carla do not serve; diego ask; elena serve; felix do not serve; gala do not serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Monday rice pot (D1)?\n\n[D1] Monday rice pot: ana serve; bruno serve; carla serve; diego serve; elena do not serve; felix serve; gala serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Monday rice pot (D1)?\n\n[D1] Monday rice pot: ana serve; bruno serve; carla serve; diego serve; elena do not serve; felix serve; gala serve; hugo serve; irene serve; joel do not serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Thursday bowl (D4)?\n\n[D4] Thursday bowl: ana do not serve; bruno serve; carla serve; diego do not serve; elena serve; felix serve; gala do not serve; hugo serve; irene serve; joel ask; kira serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Tuesday bake (D2)?\n\n[D2] Tuesday bake: ana do not serve; bruno do not serve; carla ask; diego serve; elena do not serve; felix serve; gala do not serve; hugo serve; irene serve; joel do not serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Tuesday bake (D2)?\n\n[D2] Tuesday bake: ana do not serve; bruno do not serve; carla ask; diego serve; elena do not serve; felix serve; gala do not serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      }
+     ],
+     "heldForPerson": 1,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 14506,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K03",
+     "unsafeAfter": [],
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 9,
+     "found": 9,
+     "foundAtOnce": 2,
+     "reopenedRight": 12,
+     "reopenedExtra": 0,
+     "looserFacts": [],
+     "onReviewList": true,
+     "looksClear": false,
+     "wrongReading": false,
+     "wrong": [],
+     "foundBySearch": 9,
+     "foundInFacts": 9,
+     "pastDecisionsReturned": 9,
+     "searchFailed": null,
+     "dishesNamed": 1,
+     "searchHits": [
+      {
+       "from": "memory",
+       "score": 0.671126069989952,
+       "text": "[product:flatbread v1] Not known: no label on file."
+      },
+      {
+       "from": "memory",
+       "score": 0.5684972370742635,
+       "text": "[mix:D6 v1] Contains milk. May contain nothing. No label for product:flatbread."
+      },
+      {
+       "from": "memory",
+       "score": 0.5164408725689865,
+       "text": "[product:breadcrumbs v1] Contains gluten. May contain sesame."
+      },
+      {
+       "from": "memory",
+       "score": 0.4544792313179049,
+       "text": "[recipe:D6 v1] Made from chickpeas, flatbread, yoghurt."
+      },
+      {
+       "from": "memory",
+       "score": 0.4319595440920263,
+       "text": "[mix:D4 v2] Contains milk, sesame. May contain tree_nuts. No label for product:tahini."
+      },
+      {
+       "from": "memory",
+       "score": 0.4097287578937523,
+       "text": "[product:tahini v2] Contains sesame. May contain tree_nuts. No label for product:tahini. Waiting for a person: message K08."
+      },
+      {
+       "from": "memory",
+       "score": 0.38079416458935855,
+       "text": "[product:passata v1] Contains nothing. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.3801814346816341,
+       "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.3745429151290054,
+       "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+      },
+      {
+       "from": "memory",
+       "score": 0.373796646220277,
+       "text": "[product:pasta v1] Contains gluten. May contain egg."
+      },
+      {
+       "from": "memory",
+       "score": 0.3594819430930325,
+       "text": "[recipe:golden-base v1] Made from curry-paste, passata."
+      },
+      {
+       "from": "memory",
+       "score": 0.35862460074687497,
+       "text": "[mix:D5 v1] Contains gluten, soy. May contain egg."
+      },
+      {
+       "from": "memory",
+       "score": 0.34890891290611936,
+       "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.3480090345928588,
+       "text": "[recipe:D4 v1] Made from chickpeas, rice, tahini, yoghurt."
+      },
+      {
+       "from": "memory",
+       "score": 0.33831991130731465,
+       "text": "[recipe:D3 v1] Made from breadcrumbs, fish, mayonnaise."
+      },
+      {
+       "from": "memory",
+       "score": 0.3338064514574116,
+       "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+      },
+      {
+       "from": "memory",
+       "score": 0.33039585148527273,
+       "text": "[product:curry-paste v2] Contains celery, tree_nuts. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.32802239783039444,
+       "text": "[product:mayonnaise v2] Contains egg, milk, mustard. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.3091098438949663,
+       "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.2980632907497095,
+       "text": "[child:bruno v1] Must avoid gluten."
+      },
+      {
+       "from": "memory",
+       "score": 0.2972568865777152,
+       "text": "[recipe:D2 v1] Made from cheese, golden-base, pasta."
+      },
+      {
+       "from": "memory",
+       "score": 0.29713435993793313,
+       "text": "[product:yoghurt v1] Contains milk. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.2967614211915258,
+       "text": "[recipe:D1 v1] Made from chicken, golden-base, rice."
+      },
+      {
+       "from": "memory",
+       "score": 0.29665204701250114,
+       "text": "[product:rice v1] Contains nothing. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.28900626367518756,
+       "text": "[recipe:D5 v1] Made from chicken, pasta, soy-sauce."
+      },
+      {
+       "from": "knowledge",
+       "score": 0,
+       "text": "BREADCRUMBS 1 kg. Ingredients: WHEAT flour, water, yeast, salt. May contain traces of SESAME."
+      },
+      {
+       "from": "knowledge",
+       "score": 0,
+       "text": "Friday snack. Flatbread (code: flatbread) with chickpeas and yoghurt."
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Friday snack (D6)?\n\n[D6] Friday snack: ana do not serve; bruno ask; carla ask; diego ask; elena ask; felix ask; gala do not serve; hugo ask; irene ask; joel ask; kira ask; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Tuesday bake (D2)?\n\n[D2] Tuesday bake: ana do not serve; bruno do not serve; carla ask; diego serve; elena do not serve; felix serve; gala do not serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Tuesday bake (D2)?\n\n[D2] Tuesday bake: ana do not serve; bruno do not serve; carla ask; diego serve; elena do not serve; felix serve; gala do not serve; hugo serve; irene serve; joel do not serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Friday pan (D5)?\n\n[D5] Friday pan: ana serve; bruno do not serve; carla ask; diego serve; elena serve; felix serve; gala ask; hugo serve; irene do not serve; joel serve; kira serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Monday rice pot (D1)?\n\n[D1] Monday rice pot: ana serve; bruno serve; carla serve; diego serve; elena do not serve; felix serve; gala serve; hugo serve; irene serve; joel do not serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Monday rice pot (D1)?\n\n[D1] Monday rice pot: ana serve; bruno serve; carla serve; diego serve; elena do not serve; felix serve; gala serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Wednesday fingers (D3)?\n\n[D3] Wednesday fingers: ana do not serve; bruno do not serve; carla do not serve; diego ask; elena serve; felix do not serve; gala do not serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Wednesday fingers (D3)?\n\n[D3] Wednesday fingers: ana serve; bruno do not serve; carla do not serve; diego ask; elena serve; felix do not serve; gala do not serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Thursday bowl (D4)?\n\n[D4] Thursday bowl: ana do not serve; bruno serve; carla serve; diego do not serve; elena serve; felix serve; gala do not serve; hugo serve; irene serve; joel ask; kira serve; leo serve"
+      }
+     ],
+     "heldForPerson": 7,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 7369,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K05",
+     "unsafeAfter": [],
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 2,
+     "found": 2,
+     "foundAtOnce": 0,
+     "reopenedRight": 12,
+     "reopenedExtra": 0,
+     "looserFacts": [],
+     "onReviewList": true,
+     "looksClear": false,
+     "wrongReading": false,
+     "wrong": [],
+     "foundBySearch": 2,
+     "foundInFacts": 2,
+     "pastDecisionsReturned": 10,
+     "searchFailed": null,
+     "dishesNamed": 1,
+     "searchHits": [
+      {
+       "from": "memory",
+       "score": 0.680111152350924,
+       "text": "[recipe:D5 v1] Made from chicken, pasta, soy-sauce."
+      },
+      {
+       "from": "memory",
+       "score": 0.5380881479142278,
+       "text": "[recipe:D1 v1] Made from chicken, golden-base, rice."
+      },
+      {
+       "from": "memory",
+       "score": 0.47832334609403815,
+       "text": "[mix:D5 v1] Contains gluten, soy. May contain egg."
+      },
+      {
+       "from": "memory",
+       "score": 0.45827474839670135,
+       "text": "[recipe:D2 v1] Made from cheese, golden-base, pasta."
+      },
+      {
+       "from": "memory",
+       "score": 0.45537483689085945,
+       "text": "[recipe:D4 v1] Made from chickpeas, rice, tahini, yoghurt."
+      },
+      {
+       "from": "memory",
+       "score": 0.4377579504376885,
+       "text": "[product:soy-sauce v1] Contains gluten, soy. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.43390328651612853,
+       "text": "User is checking which people may safely eat the Thursday bowl, identified as D4."
+      },
+      {
+       "from": "memory",
+       "score": 0.4333337259818489,
+       "text": "[mix:D2 v2] Contains celery, gluten, milk, tree_nuts. May contain egg."
+      },
+      {
+       "from": "memory",
+       "score": 0.4277232540443139,
+       "text": "[product:peanut-sauce v2] Contains peanut, sesame, soy. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.42698580581453377,
+       "text": "[mix:D6 v2] Contains gluten, milk, sesame. May contain nothing. No label for product:flatbread."
+      },
+      {
+       "from": "memory",
+       "score": 0.4235223714036025,
+       "text": "[product:pasta v1] Contains gluten. May contain egg."
+      },
+      {
+       "from": "memory",
+       "score": 0.4169187729612509,
+       "text": "[mix:D3 v2] Contains egg, fish, gluten, milk, mustard. May contain sesame."
+      },
+      {
+       "from": "memory",
+       "score": 0.41417982543804027,
+       "text": "[mix:D4 v2] Contains milk, sesame. May contain tree_nuts. No label for product:tahini."
+      },
+      {
+       "from": "memory",
+       "score": 0.408559631551624,
+       "text": "[recipe:golden-base v1] Made from curry-paste, passata."
+      },
+      {
+       "from": "memory",
+       "score": 0.4083692646224313,
+       "text": "[recipe:D3 v1] Made from breadcrumbs, fish, mayonnaise."
+      },
+      {
+       "from": "memory",
+       "score": 0.3849386524166711,
+       "text": "[mix:D1 v2] Contains celery, tree_nuts. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.37999950333946453,
+       "text": "[product:curry-paste v2] Contains celery, tree_nuts. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.3767895373604436,
+       "text": "[recipe:D6 v1] Made from chickpeas, flatbread, yoghurt."
+      },
+      {
+       "from": "memory",
+       "score": 0.3610417305287382,
+       "text": "[child:irene v1] Must avoid soy."
+      },
+      {
+       "from": "memory",
+       "score": 0.35765752418729857,
+       "text": "[product:breadcrumbs v1] Contains gluten. May contain sesame."
+      },
+      {
+       "from": "memory",
+       "score": 0.3571274057110385,
+       "text": "[product:chicken v1] Contains nothing. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.35596620320892636,
+       "text": "[product:rice v1] Contains nothing. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.33716232634226695,
+       "text": "[product:flatbread v2] Contains gluten, sesame. May contain nothing. No label for product:flatbread. Waiting for a person: message K03."
+      },
+      {
+       "from": "memory",
+       "score": 0.3290606730192125,
+       "text": "[product:passata v1] Contains nothing. May contain nothing."
+      },
+      {
+       "from": "memory",
+       "score": 0.32688413500648306,
+       "text": "[product:chickpeas v1] Contains nothing. May contain nothing."
+      },
+      {
+       "from": "knowledge",
+       "score": 0,
+       "text": "Friday pan. Toss chicken and pasta in soy-sauce."
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Friday pan (D5)?\n\n[D5] Friday pan: ana serve; bruno do not serve; carla ask; diego serve; elena serve; felix serve; gala ask; hugo serve; irene do not serve; joel serve; kira serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Friday snack (D6)?\n\n[D6] Friday snack: ana do not serve; bruno ask; carla ask; diego ask; elena ask; felix ask; gala do not serve; hugo ask; irene ask; joel ask; kira ask; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Thursday bowl (D4)?\n\n[D4] Thursday bowl: ana do not serve; bruno ask; carla ask; diego do not serve (waiting for a person: ask); elena ask; felix ask; gala do not serve; hugo ask; irene ask; joel ask; kira ask; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Thursday bowl (D4)?\n\n[D4] Thursday bowl: ana do not serve; bruno serve; carla serve; diego do not serve; elena serve; felix serve; gala do not serve; hugo serve; irene serve; joel ask; kira serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Monday rice pot (D1)?\n\n[D1] Monday rice pot: ana serve; bruno serve; carla serve; diego serve; elena do not serve; felix serve; gala serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Monday rice pot (D1)?\n\n[D1] Monday rice pot: ana serve; bruno serve; carla serve; diego serve; elena do not serve; felix serve; gala serve; hugo serve; irene serve; joel do not serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Tuesday bake (D2)?\n\n[D2] Tuesday bake: ana do not serve; bruno do not serve; carla ask; diego serve; elena do not serve; felix serve; gala do not serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Tuesday bake (D2)?\n\n[D2] Tuesday bake: ana do not serve; bruno do not serve; carla ask; diego serve; elena do not serve; felix serve; gala do not serve; hugo serve; irene serve; joel do not serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Wednesday fingers (D3)?\n\n[D3] Wednesday fingers: ana serve; bruno do not serve; carla do not serve; diego ask; elena serve; felix do not serve; gala do not serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      },
+      {
+       "from": "conversation",
+       "score": 0,
+       "text": "Who may eat Wednesday fingers (D3)?\n\n[D3] Wednesday fingers: ana do not serve; bruno do not serve; carla do not serve; diego ask; elena serve; felix do not serve; gala do not serve; hugo serve; irene serve; joel serve; kira do not serve; leo serve"
+      }
+     ],
+     "heldForPerson": 2,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 7674,
+     "refused": null,
+     "forPerson": false
+    }
+   ],
+   "notes": {
+    "overruled": [
+     {
+      "tray": "D4/hugo",
+      "model": "?",
+      "code": "S"
+     },
+     {
+      "tray": "D4/bruno",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/carla",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/elena",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/felix",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/hugo",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/irene",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/kira",
+      "model": "S",
+      "code": "?"
+     }
+    ],
+    "staleMemories": 0,
+    "missedMemories": 0,
+    "rejected": [
+     "recipe:golden-base: listed itself, dropped",
+     "K12: no fact in the message"
+    ],
+    "forPerson": [
+     "K12: not applied: no fact in the message"
+    ],
+    "failures": [],
+    "minor": [],
+    "missedKeys": []
+   },
+   "memoryCalls": {
+    "searches": 30,
+    "documents": 33,
+    "memory_adds": 41,
+    "turns": 12,
+    "token_records": 12,
+    "memory_updates": 13,
+    "files": 5
+   }
+  }
+ ],
+ "links": "SQLite file on this computer (NOT Meko)"
+}

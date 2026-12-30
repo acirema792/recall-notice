@@ -1,0 +1,116 @@
+[
+ {
+  "run": 13,
+  "valid": true,
+  "trays": 72,
+  "firstPlan": {
+   "rule": 72,
+   "aiAlone": 60
+  },
+  "changes": 22,
+  "right": 22,
+  "waiting": 10,
+  "reopened": 72,
+  "unsafeAtEnd": 0,
+  "aiOnReopened": {
+   "right": 32,
+   "final": 62,
+   "rightOfFinal": 32,
+   "sameAsShown": 42,
+   "saidServeButMustNot": [
+    "D4/bruno",
+    "D4/carla",
+    "D4/elena",
+    "D4/felix",
+    "D4/hugo",
+    "D4/irene",
+    "D4/kira"
+   ]
+  },
+  "simpleSearch": {
+   "inRunFile": 11,
+   "countedAgain": null,
+   "orStoredFacts": 13,
+   "orStoredFactsCountedAgain": null
+  },
+  "fromTheRunFileOnly": {
+   "documentsRight": 72,
+   "factsNotFound": 5,
+   "tokens": 50895,
+   "firstPlanTokens": 62968,
+   "documentsTokens": 43717,
+   "replanTokens": 349736,
+   "searches": 29,
+   "retries": 0
+  },
+  "timesWithFirstPlan": 3.5
+ },
+ {
+  "run": 14,
+  "valid": true,
+  "trays": 72,
+  "firstPlan": {
+   "rule": 72,
+   "aiAlone": 71
+  },
+  "changes": 22,
+  "right": 22,
+  "waiting": 10,
+  "reopened": 72,
+  "unsafeAtEnd": 0,
+  "aiOnReopened": {
+   "right": 55,
+   "final": 62,
+   "rightOfFinal": 55,
+   "sameAsShown": 65,
+   "saidServeButMustNot": [
+    "D4/bruno",
+    "D4/carla",
+    "D4/elena",
+    "D4/felix",
+    "D4/hugo",
+    "D4/irene",
+    "D4/kira"
+   ]
+  },
+  "simpleSearch": {
+   "inRunFile": 11,
+   "countedAgain": 11,
+   "orStoredFacts": 13,
+   "orStoredFactsCountedAgain": 13
+  },
+  "fromTheRunFileOnly": {
+   "documentsRight": 72,
+   "factsNotFound": 0,
+   "tokens": 57475,
+   "firstPlanTokens": 68585,
+   "documentsTokens": 50868,
+   "replanTokens": 406944,
+   "searches": 30,
+   "retries": 0
+  },
+  "timesWithFirstPlan": 3.6
+ },
+ {
+  "questions": 12,
+  "answersDiffer": {
+   "questions": [
+    "D3 v2",
+    "D4 v1",
+    "D5 v2",
+    "D6 v1",
+    "D6 v2"
+   ],
+   "trays": 60,
+   "sameAsRule": [
+    25,
+    59
+   ]
+  },
+  "answersTheSame": {
+   "questions": 7,
+   "trays": 84,
+   "sameAsRule": 77
+  }
+ }
+]

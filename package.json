@@ -1,0 +1,18 @@
+{
+  "name": "recall-notice",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs --check && node --test --test-timeout=60000 test/*.test.mjs",
+    "eval:fake": "node eval/run.mjs --fake",
+    "eval": "node --env-file=.env eval/run.mjs",
+    "eval:meko": "node --env-file=.env eval/run.mjs --meko --from 14",
+    "meko:tools": "node --env-file=.env eval/tools.mjs",
+    "probe": "node --env-file=.env eval/probe.mjs",
+    "rehearse": "node eval/rehearse.mjs",
+    "probe2": "node --env-file=.env eval/probe2.mjs"
+  }
+}

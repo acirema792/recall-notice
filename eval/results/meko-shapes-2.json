@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-29T14:02:17.989Z",
+ "steps": {
+  "store a similar fact": "ok",
+  "correct it": "ok",
+  "search right after the correction": "ok",
+  "save a decision": "ok",
+  "record tokens": "ok",
+  "upload a document": "ok",
+  "save a file": "ok",
+  "search after a wait": "ok",
+  "read the weak searches": "ok"
+ },
+ "findings": {
+  "right after the correction": {
+   "newTextWordForWord": true,
+   "oldTextStillThere": false,
+   "firstFactStillThere": true,
+   "from": {
+    "memory": 2
+   },
+   "emptyTexts": 0,
+   "savedDecisionFound": false,
+   "documentFound": false
+  },
+  "after a wait": {
+   "newTextWordForWord": true,
+   "oldTextStillThere": false,
+   "firstFactStillThere": true,
+   "from": {
+    "memory": 2,
+    "knowledge": 1
+   },
+   "emptyTexts": 1,
+   "savedDecisionFound": false,
+   "documentFound": false
+  }
+ },
+ "replies": {
+  "conversation_create": {
+   "ms": 1207,
+   "shape": {
+    "id": "string",
+    "agent_id": "string",
+    "user_id": "string",
+    "app_id": "null",
+    "run_id": "null",
+    "title": "string",
+    "metadata": {},
+    "created_at": "string",
+    "updated_at": "string"
+   }
+  },
+  "memory_add": {
+   "ms": 1240,
+   "shape": {
+    "results": [
+     {
+      "id": "string",
+      "memory": "string",
+      "event": "string",
+      "actor_id": "null",
+      "role": "string"
+     }
+    ]
+   }
+  },
+  "memory_update": {
+   "ms": 2240,
+   "shape": {
+    "message": "string"
+   }
+  },
+  "context_search": {
+   "ms": 1262,
+   "shape": {
+    "results": {
+     "knowledge_base": [],
+     "memory": [
+      {
+       "id": "string",
+       "memory": "string",
+       "hash": "string",
+       "metadata": {
+        "meko_datapack_id": "string"
+       },
+       "score": "number",
+       "created_at": "string",
+       "updated_at": "string",
+       "raw_similarity_score": "number",
+       "user_id": "string",
+       "agent_id": "string",
+       "run_id": "string",
+       "role": "string"
+      }
+     ],
+     "conversation": {
+      "hits": [],
+      "thread": []
+     }
+    },
+    "token_savings": {
+     "total_tokens": "number",
+     "memory": {
+      "tokens_sent": "number",
+      "tokens_saved": "number"
+     },
+     "tokens_saved": "number"
+    },
+    "match_quality": "string",
+    "agent_hint": "string"
+   }
+  },
+  "conversation_add_message": {
+   "ms": 268,
+   "shape": {
+    "status": "string",
+    "message_id": "string",
+    "conversation_id": "string"
+   }
+  },
+  "track_token_usage": {
+   "ms": 971,
+   "shape": {
+    "recorded": "boolean"
+   }
+  },
+  "knowledgebase_upload_document": {
+   "ms": 1133,
+   "shape": {
+    "datapack_id": "string",
+    "url": "string",
+    "fields": {
+     "X-Amz-Algorithm": "string",
+     "X-Amz-Credential": "string",
+     "X-Amz-Date": "string",
+     "X-Amz-Signature": "string",
+     "key": "string",
+     "policy": "string",
+     "x-amz-checksum-sha256": "string"
+    },
+    "key": "string",
+    "already_uploaded": "boolean"
+   }
+  },
+  "artifact_put": {
+   "ms": 482,
+   "shape": {
+    "artifact_id": "string",
+    "content_hash": "string",
+    "filename": "string",
+    "content_type": "string",
+    "size_bytes": "number",
+    "stored_in": "string"
+   }
+  },
+  "context_search (again)": {
+   "ms": 1186,
+   "shape": {
+    "results": {
+     "knowledge_base": [
+      {
+       "id": "string",
+       "chunk_text": "string",
+       "document_id": "string",
+       "metadata_filters": {},
+       "distance": "number",
+       "match_type": "string",
+       "rank": "number",
+       "rerank_score": "number"
+      }
+     ],
+     "memory": [
+      {
+       "id": "string",
+       "memory": "string",
+       "hash": "string",
+       "metadata": {
+        "meko_datapack_id": "string"
+       },
+       "score": "number",
+       "created_at": "string",
+       "updated_at": "string",
+       "raw_similarity_score": "number",
+       "user_id": "string",
+       "agent_id": "string",
+       "run_id": "string",
+       "role": "string"
+      }
+     ],
+     "conversation": {
+      "hits": [],
+      "thread": []
+     }
+    },
+    "token_savings": {
+     "total_tokens": "number",
+     "knowledge_base": {
+      "tokens_sent": "number",
+      "tokens_saved": "number"
+     },
+     "memory": {
+      "tokens_sent": "number",
+      "tokens_saved": "number"
+     },
+     "tokens_saved": "number"
+    },
+    "match_quality": "string",
+    "agent_hint": "string"
+   }
+  },
+  "selflearning_query_log": {
+   "ms": 581,
+   "shape": {
+    "datapack_id": "string",
+    "band": "string",
+    "last": "string",
+    "page": "number",
+    "page_size": "number",
+    "total": "number",
+    "has_more": "boolean",
+    "rows": []
+   }
+  }
+ },
+ "calls": 10
+}

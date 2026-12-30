@@ -1,0 +1,119 @@
+1
+00:00:00,500 --> 00:00:03,620
+10:40, Monday morning. Lunch is at twelve.
+
+2
+00:00:03,620 --> 00:00:06,810
+A supplier writes: the curry paste now has cashew in it.
+
+3
+00:00:07,260 --> 00:00:12,373
+Joel is allergic to cashew. His lunch was already approved, with the old recipe.
+
+4
+00:00:12,823 --> 00:00:16,293
+Correct the memory, and the AI agents can know.
+
+5
+00:00:16,293 --> 00:00:18,900
+But nobody goes back to what they already decided.
+
+6
+00:00:20,300 --> 00:00:24,060
+This is Recall Notice. When an agent's memory was wrong,
+
+7
+00:00:24,060 --> 00:00:26,200
+it finds the decisions that relied on it.
+
+8
+00:00:27,000 --> 00:00:30,360
+Now we follow the links. The paste is in a base sauce.
+
+9
+00:00:30,360 --> 00:00:33,436
+The base is in two dishes. Neither one says curry.
+
+10
+00:00:34,486 --> 00:00:39,956
+24 trays are checked again. Two change, both Joel's. 48 are left alone.
+
+11
+00:00:40,406 --> 00:00:43,236
+Anyone can ask why, down to the word on the label.
+
+12
+00:00:44,636 --> 00:00:49,906
+Meko is the shared memory. It keeps the facts, the documents and the answers.
+
+13
+00:00:49,906 --> 00:00:53,576
+This is Joel's old answer, before the supplier's message.
+
+14
+00:00:53,576 --> 00:00:55,389
+And this is the new one, after it.
+
+15
+00:00:57,489 --> 00:01:00,839
+We add the links: which answer relied on which fact.
+
+16
+00:01:00,839 --> 00:01:04,320
+So Meko remembers, and Recall Notice knows what to check again.
+
+17
+00:01:05,420 --> 00:01:11,050
+An AI can misread. In one test, it noted the milk on a label and left out the fish.
+
+18
+00:01:11,050 --> 00:01:12,840
+The code kept the fish.
+
+19
+00:01:12,840 --> 00:01:16,542
+Felix is allergic to fish, and his tray stayed on "Don't serve".
+
+20
+00:01:17,942 --> 00:01:20,642
+And a less strict answer waits for a person.
+
+21
+00:01:20,642 --> 00:01:23,882
+Elena's father writes: her allergy is ruled out.
+
+22
+00:01:23,882 --> 00:01:27,812
+Three of her trays wait for a name, a reason and a tick.
+
+23
+00:01:27,812 --> 00:01:30,620
+The kitchen lead approves, and now they say "Serve".
+
+24
+00:01:32,620 --> 00:01:37,620
+We tested 36 messages with a real AI, in four full runs.
+
+25
+00:01:37,620 --> 00:01:41,410
+Following the links reached all 97 tray changes.
+
+26
+00:01:41,410 --> 00:01:44,365
+A simple search of past decisions named 28.
+
+27
+00:01:46,765 --> 00:01:50,905
+11:58. Joel's lunch was made again, without the paste.
+
+28
+00:01:50,905 --> 00:01:54,273
+He is safe. He eats at twelve, with Elena and Felix.
+
+29
+00:01:55,673 --> 00:02:02,143
+School lunch is our example. The same idea fits any team whose agents decide from shared memory.
+
+30
+00:02:02,143 --> 00:02:04,864
+Change a fact yourself. No account needed.

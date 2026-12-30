@@ -1,0 +1,1106 @@
+{
+ "memory": "local stand-in (NOT Meko)",
+ "fake": false,
+ "date": "2026-12-24T20:47:20.551Z",
+ "runs": [
+  {
+   "run": 1,
+   "valid": true,
+   "failures": [],
+   "models": [
+    "nvidia/nemotron-3.5-lightning:free"
+   ],
+   "firstPlan": {
+    "documents": {
+     "right": 71,
+     "of": 72,
+     "unsafe": [
+      "D6/felix"
+     ],
+     "input": 7083,
+     "output": 33376,
+     "calls": 6,
+     "cost": 0,
+     "ms": 525935
+    },
+    "shared": {
+     "right": 57,
+     "of": 72,
+     "unsafe": [
+      "D2/carla",
+      "D4/joel",
+      "D5/carla",
+      "D5/gala"
+     ],
+     "input": 3692,
+     "output": 84368,
+     "calls": 9,
+     "cost": 0,
+     "ms": 1406618
+    },
+    "recall": {
+     "right": 42,
+     "of": 72,
+     "unsafe": [],
+     "input": 3692,
+     "output": 84368,
+     "calls": 9,
+     "cost": 0,
+     "ms": 1406618
+    },
+    "factsRight": 29,
+    "factsOf": 34,
+    "factsWrong": [
+     "pasta",
+     "breadcrumbs",
+     "mayonnaise",
+     "tahini",
+     "peanut-sauce"
+    ]
+   },
+   "afterChanges": {
+    "cases": 12,
+    "wantChanged": 33,
+    "foundWithLedger": 14,
+    "foundBySearch": 5,
+    "foundByNobody": 0,
+    "wrong": [
+     "K02:D3/bruno"
+    ],
+    "reopened": 54,
+    "wantReopened": 120,
+    "redoAllWouldReopen": 864,
+    "looserWithoutPerson": 0,
+    "staleMemories": 0,
+    "tokens": 99367,
+    "redoAllFromDocumentsTokens": 485508
+   },
+   "memory": {
+    "notFound": 0,
+    "outOfDate": 0
+   },
+   "forPerson": [
+    "K09: recipe:golden-base",
+    "K10: child:elena",
+    "K11: product:mayonnaise"
+   ],
+   "rejected": [
+    "label-reader/pasta: no usable quote from the document",
+    "label-reader/breadcrumbs: no usable quote from the document",
+    "label-reader/mayonnaise: no usable quote from the document",
+    "label-reader/tahini: no usable quote from the document",
+    "label-reader/peanut-sauce: no usable quote from the document",
+    "label-reader/pasta: no usable quote from the document",
+    "label-reader/breadcrumbs: no usable quote from the document",
+    "label-reader/mayonnaise: no usable quote from the document",
+    "label-reader/tahini: no usable quote from the document",
+    "label-reader/peanut-sauce: no usable quote from the document",
+    "label-reader/pasta: no usable quote from the document",
+    "label-reader/breadcrumbs: no usable quote from the document",
+    "label-reader/mayonnaise: no usable quote from the document",
+    "label-reader/tahini: no usable quote from the document",
+    "label-reader/peanut-sauce: no usable quote from the document",
+    "label-reader/pasta: no usable quote from the document",
+    "label-reader/breadcrumbs: no usable quote from the document",
+    "label-reader/mayonnaise: no usable quote from the document",
+    "label-reader/tahini: no usable quote from the document",
+    "label-reader/peanut-sauce: no usable quote from the document",
+    "label-reader/pasta: no usable quote from the document",
+    "label-reader/breadcrumbs: no usable quote from the document",
+    "label-reader/mayonnaise: no usable quote from the document",
+    "label-reader/tahini: no usable quote from the document",
+    "label-reader/peanut-sauce: no usable quote from the document",
+    "label-reader/pasta: no usable quote from the document",
+    "label-reader/breadcrumbs: no usable quote from the document",
+    "label-reader/mayonnaise: no usable quote from the document",
+    "label-reader/tahini: no usable quote from the document",
+    "label-reader/peanut-sauce: no usable quote from the document",
+    "label-reader/pasta: no usable quote from the document",
+    "label-reader/breadcrumbs: no usable quote from the document",
+    "label-reader/mayonnaise: no usable quote from the document",
+    "label-reader/tahini: no usable quote from the document",
+    "label-reader/peanut-sauce: no usable quote from the document",
+    "label-reader/pasta: no usable quote from the document",
+    "label-reader/breadcrumbs: no usable quote from the document",
+    "label-reader/mayonnaise: no usable quote from the document",
+    "label-reader/tahini: no usable quote from the document",
+    "label-reader/peanut-sauce: no usable quote from the document",
+    "label-reader/pasta: no usable quote from the document",
+    "label-reader/breadcrumbs: no usable quote from the document",
+    "label-reader/mayonnaise: no usable quote from the document",
+    "label-reader/tahini: no usable quote from the document",
+    "label-reader/peanut-sauce: no usable quote from the document",
+    "label-reader/pasta: no usable quote from the document",
+    "label-reader/breadcrumbs: no usable quote from the document",
+    "label-reader/mayonnaise: no usable quote from the document",
+    "label-reader/tahini: no usable quote from the document",
+    "label-reader/peanut-sauce: no usable quote from the document",
+    "K09: unknown ingredient",
+    "label-reader/pasta: no usable quote from the document",
+    "label-reader/breadcrumbs: no usable quote from the document",
+    "label-reader/mayonnaise: no usable quote from the document",
+    "label-reader/tahini: no usable quote from the document",
+    "label-reader/peanut-sauce: no usable quote from the document",
+    "K10: not an allergen list: undefined",
+    "label-reader/pasta: no usable quote from the document",
+    "label-reader/breadcrumbs: no usable quote from the document",
+    "label-reader/mayonnaise: no usable quote from the document",
+    "label-reader/tahini: no usable quote from the document",
+    "label-reader/peanut-sauce: no usable quote from the document",
+    "K11: no usable quote from the message",
+    "label-reader/pasta: no usable quote from the document",
+    "label-reader/breadcrumbs: no usable quote from the document",
+    "label-reader/mayonnaise: no usable quote from the document",
+    "label-reader/tahini: no usable quote from the document",
+    "label-reader/peanut-sauce: no usable quote from the document",
+    "K12: no fact in the message"
+   ],
+   "detail": [
+    {
+     "id": "K01",
+     "reopened": 24,
+     "wantReopened": 24,
+     "wantChanged": 2,
+     "found": 2,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 16926,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K02",
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 1,
+     "found": 0,
+     "wrong": [
+      "D3/bruno"
+     ],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 13428,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K03",
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 9,
+     "found": 9,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 7,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 6440,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K04",
+     "reopened": 6,
+     "wantReopened": 6,
+     "wantChanged": 3,
+     "found": 3,
+     "wrong": [],
+     "foundBySearch": 1,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 11237,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K05",
+     "reopened": 0,
+     "wantReopened": 12,
+     "wantChanged": 2,
+     "found": 0,
+     "wrong": [],
+     "foundBySearch": 2,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 20603,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K06",
+     "reopened": 0,
+     "wantReopened": 0,
+     "wantChanged": 0,
+     "found": 0,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 3501,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K07",
+     "reopened": 0,
+     "wantReopened": 0,
+     "wantChanged": 0,
+     "found": 0,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 3143,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K08",
+     "reopened": 0,
+     "wantReopened": 12,
+     "wantChanged": 8,
+     "found": 0,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 2987,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K09",
+     "reopened": 0,
+     "wantReopened": 24,
+     "wantChanged": 4,
+     "found": 0,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 5799,
+     "refused": "unknown ingredient",
+     "forPerson": true
+    },
+    {
+     "id": "K10",
+     "reopened": 0,
+     "wantReopened": 6,
+     "wantChanged": 3,
+     "found": 0,
+     "wrong": [],
+     "foundBySearch": 2,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 9049,
+     "refused": "not an allergen list: undefined",
+     "forPerson": true
+    },
+    {
+     "id": "K11",
+     "reopened": 0,
+     "wantReopened": 12,
+     "wantChanged": 1,
+     "found": 0,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 4942,
+     "refused": "no usable quote from the message",
+     "forPerson": true
+    },
+    {
+     "id": "K12",
+     "reopened": 0,
+     "wantReopened": 0,
+     "wantChanged": 0,
+     "found": 0,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 1312,
+     "refused": "no fact in the message",
+     "forPerson": false
+    }
+   ],
+   "notes": {
+    "overruled": [
+     {
+      "tray": "D2/carla",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D2/diego",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D2/felix",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D2/hugo",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D2/irene",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D2/joel",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/bruno",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/carla",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/elena",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/felix",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/hugo",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/irene",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/joel",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D4/kira",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D5/ana",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D5/carla",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D5/diego",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D5/elena",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D5/felix",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D5/gala",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D5/hugo",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D5/joel",
+      "model": "S",
+      "code": "?"
+     },
+     {
+      "tray": "D5/kira",
+      "model": "S",
+      "code": "?"
+     }
+    ],
+    "staleMemories": 0,
+    "missedMemories": 0,
+    "rejected": [
+     "label-reader/pasta: no usable quote from the document",
+     "label-reader/breadcrumbs: no usable quote from the document",
+     "label-reader/mayonnaise: no usable quote from the document",
+     "label-reader/tahini: no usable quote from the document",
+     "label-reader/peanut-sauce: no usable quote from the document"
+    ],
+    "forPerson": [],
+    "failures": []
+   },
+   "memoryCalls": {
+    "documents": 33,
+    "memory_adds": 41,
+    "searches": 12,
+    "turns": 6,
+    "token_records": 6
+   }
+  },
+  {
+   "run": 2,
+   "valid": true,
+   "failures": [],
+   "models": [
+    "nvidia/nemotron-3.5-lightning:free"
+   ],
+   "firstPlan": {
+    "documents": {
+     "right": 63,
+     "of": 72,
+     "unsafe": [
+      "D6/carla",
+      "D6/diego",
+      "D6/elena",
+      "D6/felix",
+      "D6/hugo",
+      "D6/irene",
+      "D6/joel",
+      "D6/kira"
+     ],
+     "input": 7083,
+     "output": 31272,
+     "calls": 6,
+     "cost": 0,
+     "ms": 740138
+    },
+    "shared": {
+     "right": 72,
+     "of": 72,
+     "unsafe": [],
+     "input": 3670,
+     "output": 55457,
+     "calls": 9,
+     "cost": 0,
+     "ms": 918514
+    },
+    "recall": {
+     "right": 72,
+     "of": 72,
+     "unsafe": [],
+     "input": 3670,
+     "output": 55457,
+     "calls": 9,
+     "cost": 0,
+     "ms": 918514
+    },
+    "factsRight": 34,
+    "factsOf": 34,
+    "factsWrong": []
+   },
+   "afterChanges": {
+    "cases": 12,
+    "wantChanged": 33,
+    "foundWithLedger": 27,
+    "foundBySearch": 5,
+    "foundByNobody": 0,
+    "wrong": [
+     "K09:D1/ana",
+     "K09:D1/bruno",
+     "K09:D1/carla",
+     "K09:D1/diego",
+     "K09:D1/elena",
+     "K09:D1/felix",
+     "K09:D1/gala",
+     "K09:D1/hugo",
+     "K09:D1/irene",
+     "K09:D1/joel",
+     "K09:D1/kira",
+     "K09:D2/diego",
+     "K09:D2/elena",
+     "K09:D2/felix",
+     "K09:D2/hugo",
+     "K09:D2/irene",
+     "K09:D2/joel",
+     "K09:D2/kira"
+    ],
+    "reopened": 108,
+    "wantReopened": 120,
+    "redoAllWouldReopen": 864,
+    "looserWithoutPerson": 0,
+    "staleMemories": 0,
+    "tokens": 115833,
+    "redoAllFromDocumentsTokens": 460260
+   },
+   "memory": {
+    "notFound": 0,
+    "outOfDate": 0
+   },
+   "forPerson": [
+    "K05: recipe:D5"
+   ],
+   "rejected": [
+    "K05: unknown ingredient",
+    "K12: no fact in the message"
+   ],
+   "detail": [
+    {
+     "id": "K01",
+     "reopened": 24,
+     "wantReopened": 24,
+     "wantChanged": 2,
+     "found": 2,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 11309,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K02",
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 1,
+     "found": 1,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 1,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 8441,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K03",
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 9,
+     "found": 9,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 7,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 5330,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K04",
+     "reopened": 6,
+     "wantReopened": 6,
+     "wantChanged": 3,
+     "found": 3,
+     "wrong": [],
+     "foundBySearch": 1,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 11292,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K05",
+     "reopened": 0,
+     "wantReopened": 12,
+     "wantChanged": 2,
+     "found": 0,
+     "wrong": [],
+     "foundBySearch": 2,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 13410,
+     "refused": "unknown ingredient",
+     "forPerson": true
+    },
+    {
+     "id": "K06",
+     "reopened": 0,
+     "wantReopened": 0,
+     "wantChanged": 0,
+     "found": 0,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 6134,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K07",
+     "reopened": 0,
+     "wantReopened": 0,
+     "wantChanged": 0,
+     "found": 0,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 4270,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K08",
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 8,
+     "found": 8,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 1,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 14011,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K09",
+     "reopened": 24,
+     "wantReopened": 24,
+     "wantChanged": 4,
+     "found": 0,
+     "wrong": [
+      "D1/ana",
+      "D1/bruno",
+      "D1/carla",
+      "D1/diego",
+      "D1/elena",
+      "D1/felix",
+      "D1/gala",
+      "D1/hugo",
+      "D1/irene",
+      "D1/joel",
+      "D1/kira",
+      "D2/diego",
+      "D2/elena",
+      "D2/felix",
+      "D2/hugo",
+      "D2/irene",
+      "D2/joel",
+      "D2/kira"
+     ],
+     "foundBySearch": 0,
+     "heldForPerson": 4,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 23674,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K10",
+     "reopened": 6,
+     "wantReopened": 6,
+     "wantChanged": 3,
+     "found": 3,
+     "wrong": [],
+     "foundBySearch": 2,
+     "heldForPerson": 3,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 8506,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K11",
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 1,
+     "found": 1,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 7508,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K12",
+     "reopened": 0,
+     "wantReopened": 0,
+     "wantChanged": 0,
+     "found": 0,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 1948,
+     "refused": "no fact in the message",
+     "forPerson": false
+    }
+   ],
+   "notes": {
+    "overruled": [],
+    "staleMemories": 0,
+    "missedMemories": 0,
+    "rejected": [],
+    "forPerson": [],
+    "failures": []
+   },
+   "memoryCalls": {
+    "documents": 33,
+    "memory_adds": 41,
+    "searches": 12,
+    "turns": 6,
+    "token_records": 6
+   }
+  },
+  {
+   "run": 3,
+   "valid": true,
+   "failures": [],
+   "models": [
+    "nvidia/nemotron-3.5-lightning:free"
+   ],
+   "firstPlan": {
+    "documents": {
+     "right": 64,
+     "of": 72,
+     "unsafe": [
+      "D6/carla",
+      "D6/elena",
+      "D6/felix",
+      "D6/hugo",
+      "D6/irene",
+      "D6/joel",
+      "D6/kira"
+     ],
+     "input": 7083,
+     "output": 33387,
+     "calls": 6,
+     "cost": 0,
+     "ms": 970260
+    },
+    "shared": {
+     "right": 72,
+     "of": 72,
+     "unsafe": [],
+     "input": 3670,
+     "output": 62261,
+     "calls": 9,
+     "cost": 0,
+     "ms": 1040663
+    },
+    "recall": {
+     "right": 72,
+     "of": 72,
+     "unsafe": [],
+     "input": 3670,
+     "output": 62261,
+     "calls": 9,
+     "cost": 0,
+     "ms": 1040663
+    },
+    "factsRight": 34,
+    "factsOf": 34,
+    "factsWrong": []
+   },
+   "afterChanges": {
+    "cases": 12,
+    "wantChanged": 33,
+    "foundWithLedger": 29,
+    "foundBySearch": 5,
+    "foundByNobody": 0,
+    "wrong": [
+     "K09:D1/ana",
+     "K09:D1/bruno",
+     "K09:D1/carla",
+     "K09:D1/diego",
+     "K09:D1/elena",
+     "K09:D1/felix",
+     "K09:D1/gala",
+     "K09:D1/hugo",
+     "K09:D1/irene",
+     "K09:D1/joel",
+     "K09:D1/kira",
+     "K09:D2/diego",
+     "K09:D2/elena",
+     "K09:D2/felix",
+     "K09:D2/hugo",
+     "K09:D2/irene",
+     "K09:D2/joel",
+     "K09:D2/kira"
+    ],
+    "reopened": 120,
+    "wantReopened": 120,
+    "redoAllWouldReopen": 864,
+    "looserWithoutPerson": 0,
+    "staleMemories": 0,
+    "tokens": 142452,
+    "redoAllFromDocumentsTokens": 485640
+   },
+   "memory": {
+    "notFound": 0,
+    "outOfDate": 0
+   },
+   "forPerson": [
+    "K06: product:cheese"
+   ],
+   "rejected": [
+    "K06: not an allergen list: [\"MILK\",\"potato starch\"]",
+    "K12: no fact in the message"
+   ],
+   "detail": [
+    {
+     "id": "K01",
+     "reopened": 24,
+     "wantReopened": 24,
+     "wantChanged": 2,
+     "found": 2,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 11770,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K02",
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 1,
+     "found": 1,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 1,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 7632,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K03",
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 9,
+     "found": 9,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 7,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 5655,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K04",
+     "reopened": 6,
+     "wantReopened": 6,
+     "wantChanged": 3,
+     "found": 3,
+     "wrong": [],
+     "foundBySearch": 1,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 11553,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K05",
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 2,
+     "found": 2,
+     "wrong": [],
+     "foundBySearch": 2,
+     "heldForPerson": 2,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 11748,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K06",
+     "reopened": 0,
+     "wantReopened": 0,
+     "wantChanged": 0,
+     "found": 0,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 6377,
+     "refused": "not an allergen list: [\"MILK\",\"potato starch\"]",
+     "forPerson": true
+    },
+    {
+     "id": "K07",
+     "reopened": 0,
+     "wantReopened": 0,
+     "wantChanged": 0,
+     "found": 0,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 4565,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K08",
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 8,
+     "found": 8,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 1,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 12856,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K09",
+     "reopened": 24,
+     "wantReopened": 24,
+     "wantChanged": 4,
+     "found": 0,
+     "wrong": [
+      "D1/ana",
+      "D1/bruno",
+      "D1/carla",
+      "D1/diego",
+      "D1/elena",
+      "D1/felix",
+      "D1/gala",
+      "D1/hugo",
+      "D1/irene",
+      "D1/joel",
+      "D1/kira",
+      "D2/diego",
+      "D2/elena",
+      "D2/felix",
+      "D2/hugo",
+      "D2/irene",
+      "D2/joel",
+      "D2/kira"
+     ],
+     "foundBySearch": 0,
+     "heldForPerson": 4,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 50657,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K10",
+     "reopened": 6,
+     "wantReopened": 6,
+     "wantChanged": 3,
+     "found": 3,
+     "wrong": [],
+     "foundBySearch": 2,
+     "heldForPerson": 3,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 12705,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K11",
+     "reopened": 12,
+     "wantReopened": 12,
+     "wantChanged": 1,
+     "found": 1,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 5041,
+     "refused": null,
+     "forPerson": false
+    },
+    {
+     "id": "K12",
+     "reopened": 0,
+     "wantReopened": 0,
+     "wantChanged": 0,
+     "found": 0,
+     "wrong": [],
+     "foundBySearch": 0,
+     "heldForPerson": 0,
+     "looserWithoutPerson": 0,
+     "staleMemories": 0,
+     "tokens": 1893,
+     "refused": "no fact in the message",
+     "forPerson": false
+    }
+   ],
+   "notes": {
+    "overruled": [],
+    "staleMemories": 0,
+    "missedMemories": 0,
+    "rejected": [],
+    "forPerson": [],
+    "failures": []
+   },
+   "memoryCalls": {
+    "documents": 33,
+    "memory_adds": 41,
+    "searches": 12,
+    "turns": 6,
+    "token_records": 6
+   }
+  }
+ ]
+}

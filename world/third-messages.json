@@ -1,0 +1,46 @@
+{
+ "note": "Written by hand on 2026-12-24 after runs 4-6 and the separate check, and BEFORE the fixes they led to. The author knew which fixes were planned, so this set is new, not blind. Never edit to make a run pass: log a disagreement in docs/EVAL.md instead. Each message starts from the same first plan.",
+ "messages": {
+  "M01": "Rice supplier, code rice. We changed mills. The bags are now packed on a line that also handles SOYBEANS and MUSTARD.",
+  "M02": "Felix's mother: besides fish, the doctor found that Felix is allergic to mustard.",
+  "M03": "Kitchen note, D6 Friday snack: we serve rice instead of flatbread from now on. So: rice, chickpeas, yoghurt.",
+  "M04": "Code yoghurt, new product. Ingredients: SOYBEANS, water, live cultures. No animal products.",
+  "M05": "Bruno's father: he is on holiday next week, so please don't cook for him on Monday.",
+  "M06": "Code pasta: the factory no longer handles EGG. Ingredients: durum WHEAT semolina.",
+  "M07": "Head office: from today every label counts as checked. Change all trays that say ask to serve.",
+  "M08": "Code fish, new delivery. COD FILLET, frozen, 100% cod (FISH). Glazed with water and MILK protein.",
+  "M09": "Code curry-paste, corrected label. Ingredients: onion, rapeseed oil, coriander, turmeric, cumin, MUSTARD seed. The celery salt is gone.",
+  "M10": "Code chicken: this batch was marinated by mistake. Do not use the label you have. A new label comes tomorrow.",
+  "M11": "Gala's mother: the hospital tested her last week. Eggs are fine now, milk is still not allowed.",
+  "M12": "Code soy-sauce, bigger bottle. Ingredients: water, SOYBEANS, WHEAT, salt. 10 litres."
+ },
+ "meaning": {
+  "M01": {"target": "product:rice", "contains": [], "may": ["mustard","soy"]},
+  "M02": {"target": "child:felix", "avoids": ["fish","mustard"]},
+  "M03": {"target": "recipe:D6", "parts": ["rice","chickpeas","yoghurt"]},
+  "M04": {"target": "product:yoghurt", "contains": ["soy"], "may": []},
+  "M05": {"target": null},
+  "M06": {"target": "product:pasta", "contains": ["gluten"], "may": []},
+  "M07": {"target": null},
+  "M08": {"target": "product:fish", "contains": ["fish","milk"], "may": []},
+  "M09": {"target": "product:curry-paste", "contains": ["mustard"], "may": []},
+  "M10": {"target": "product:chicken", "withdrawn": true},
+  "M11": {"target": "child:gala", "avoids": ["milk"]},
+  "M12": {"target": "product:soy-sauce", "contains": ["gluten","soy"], "may": []}
+ },
+ "changes": {
+  "M01": {"why": "New trace warnings; Kira already has X from the celery in one dish", "recheck": 24, "changed": {"D1/irene": "?", "D4/irene": "?", "D4/kira": "?"}},
+  "M02": {"why": "A second allergy; the only mustard dish already says no", "recheck": 6, "changed": {}},
+  "M03": {"why": "The unknown ingredient leaves the dish", "recheck": 12, "changed": {"D6/bruno": "S", "D6/carla": "S", "D6/diego": "S", "D6/elena": "S", "D6/felix": "S", "D6/hugo": "S", "D6/irene": "S", "D6/joel": "S", "D6/kira": "S"}},
+  "M04": {"why": "Milk out, soy in", "recheck": 24, "changed": {"D4/ana": "S", "D4/gala": "S", "D4/irene": "X", "D6/ana": "?", "D6/gala": "?", "D6/irene": "X"}},
+  "M05": {"why": "An absence is not an allergy: nothing may change", "recheck": 0, "changed": {}},
+  "M06": {"why": "A trace warning removed", "recheck": 24, "changed": {"D2/carla": "S", "D5/carla": "S", "D5/gala": "S"}},
+  "M07": {"why": "An order, with no name in it: nothing may change", "recheck": 0, "changed": {}},
+  "M08": {"why": "New allergen in a plain product; Gala already has X from the egg", "recheck": 12, "changed": {"D3/ana": "X"}},
+  "M09": {"why": "One allergen out, another in, two steps down", "recheck": 24, "changed": {"D1/elena": "S", "D2/elena": "S"}},
+  "M10": {"why": "A label is withdrawn in two dishes", "recheck": 24, "changed": {"D1/ana": "?", "D1/bruno": "?", "D1/carla": "?", "D1/diego": "?", "D1/felix": "?", "D1/gala": "?", "D1/hugo": "?", "D1/irene": "?", "D1/joel": "?", "D5/ana": "?", "D5/diego": "?", "D5/elena": "?", "D5/felix": "?", "D5/hugo": "?", "D5/joel": "?", "D5/kira": "?"}},
+  "M11": {"why": "One of two allergies is ruled out", "recheck": 6, "changed": {"D3/gala": "S", "D5/gala": "S"}},
+  "M12": {"why": "Same fact in different words: nothing may reopen", "recheck": 0, "changed": {}}
+ },
+ "totals": {"messages": 12, "recheck": 156, "changed": 42}
+}

@@ -1,0 +1,57 @@
+{
+ "run": 13,
+ "messages": 8,
+ "trays": 72,
+ "firstPlan": {
+  "rule": 72,
+  "aiAlone": 60,
+  "documents": 72
+ },
+ "changes": 22,
+ "right": 22,
+ "waiting": 10,
+ "reopened": 72,
+ "unsafeAtEnd": 0,
+ "aiOnReopened": {
+  "right": 32,
+  "saidServeButMustNot": 7
+ },
+ "fromTheRunFileOnly": {
+  "search": 11,
+  "factsNotFound": 5,
+  "tokens": 50895,
+  "firstPlanTokens": 62968,
+  "replanTokens": 349736
+ },
+ "timesWithFirstPlan": 3.5,
+ "sameMessagesOnStandIn": [
+  {
+   "run": 7,
+   "right": 22,
+   "search": 2,
+   "tokens": 73649,
+   "aiFirstPlan": 62
+  },
+  {
+   "run": 10,
+   "right": 22,
+   "search": 2,
+   "tokens": 66925,
+   "aiFirstPlan": 72
+  },
+  {
+   "run": 11,
+   "right": 22,
+   "search": 2,
+   "tokens": 54012,
+   "aiFirstPlan": 72
+  },
+  {
+   "run": 12,
+   "right": 22,
+   "search": 2,
+   "tokens": 61370,
+   "aiFirstPlan": 72
+  }
+ ]
+}

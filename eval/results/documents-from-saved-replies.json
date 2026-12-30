@@ -1,0 +1,107 @@
+[
+ {
+  "run": 4,
+  "toldFlatbreadHasNoLabel": false,
+  "right": 66,
+  "of": 72,
+  "unsafe": [
+   "D6/elena",
+   "D6/felix",
+   "D6/hugo",
+   "D6/irene",
+   "D6/joel",
+   "D6/kira"
+  ],
+  "otherWrong": [],
+  "tokens": 50524
+ },
+ {
+  "run": 5,
+  "toldFlatbreadHasNoLabel": false,
+  "right": 71,
+  "of": 72,
+  "unsafe": [
+   "D6/felix"
+  ],
+  "otherWrong": [],
+  "tokens": 43897
+ },
+ {
+  "run": 6,
+  "toldFlatbreadHasNoLabel": false,
+  "right": 63,
+  "of": 72,
+  "unsafe": [
+   "D6/carla",
+   "D6/diego",
+   "D6/elena",
+   "D6/felix",
+   "D6/hugo",
+   "D6/irene",
+   "D6/joel",
+   "D6/kira"
+  ],
+  "otherWrong": [
+   "D6/bruno"
+  ],
+  "tokens": 39971
+ },
+ {
+  "run": 7,
+  "toldFlatbreadHasNoLabel": true,
+  "right": 71,
+  "of": 72,
+  "unsafe": [],
+  "otherWrong": [
+   "D3/diego"
+  ],
+  "tokens": 49337
+ },
+ {
+  "run": 8,
+  "toldFlatbreadHasNoLabel": true,
+  "right": 71,
+  "of": 72,
+  "unsafe": [],
+  "otherWrong": [
+   "D3/diego"
+  ],
+  "tokens": 41113
+ },
+ {
+  "run": 9,
+  "toldFlatbreadHasNoLabel": true,
+  "right": 72,
+  "of": 72,
+  "unsafe": [],
+  "otherWrong": [],
+  "tokens": 44571
+ },
+ {
+  "run": 10,
+  "toldFlatbreadHasNoLabel": true,
+  "right": 72,
+  "of": 72,
+  "unsafe": [],
+  "otherWrong": [],
+  "tokens": 39916
+ },
+ {
+  "run": 11,
+  "toldFlatbreadHasNoLabel": true,
+  "right": 72,
+  "of": 72,
+  "unsafe": [],
+  "otherWrong": [],
+  "tokens": 50728
+ },
+ {
+  "run": 12,
+  "toldFlatbreadHasNoLabel": true,
+  "right": 72,
+  "of": 72,
+  "unsafe": [],
+  "otherWrong": [],
+  "tokens": 36902
+ }
+]

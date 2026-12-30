@@ -1,0 +1,144 @@
+{
+ "01": {
+  "say": "Ten forty, Monday morning. Lunch is at twelve. A supplier writes: the curry paste now has cashew in it.",
+  "seconds": 6.3095,
+  "caps": [
+   0.0,
+   3.12
+  ],
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "02": {
+  "say": "Joel is allergic to cashew. His lunch was already approved, with the old recipe.",
+  "seconds": 5.1131,
+  "caps": [
+   0.0
+  ],
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "03": {
+  "say": "Correct the memory, and the AI agents can know. But nobody goes back to what they already decided.",
+  "seconds": 6.0776,
+  "caps": [
+   0.0,
+   3.47
+  ],
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "04": {
+  "say": "This is Recall Notice. When an agent's memory was wrong, it finds the decisions that relied on it.",
+  "seconds": 5.8995,
+  "caps": [
+   0.0,
+   3.76
+  ],
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "05": {
+  "say": "Now we follow the links. The paste is in a base sauce. The base is in two dishes. Neither one says curry.",
+  "seconds": 6.4363,
+  "caps": [
+   0.0,
+   3.36
+  ],
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "06": {
+  "say": "Twenty-four trays are checked again. Two change, both Joel's. Forty-eight are left alone.",
+  "seconds": 5.4702,
+  "caps": [
+   0.0
+  ],
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "07": {
+  "say": "Anyone can ask why, down to the word on the label.",
+  "seconds": 2.8302,
+  "caps": [
+   0.0
+  ],
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "12": {
+  "say": "Meeko is the shared memory. It keeps the facts, the documents, and the answers. This is Joel's old answer, before the supplier's message. And this is the new one, after it.",
+  "seconds": 10.7528,
+  "caps": [
+   0.0,
+   5.27,
+   8.94
+  ],
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "13": {
+  "say": "We add the links: which answer relied on which fact. So Meeko remembers, and Recall Notice knows what to check again.",
+  "seconds": 6.8311,
+  "caps": [
+   0.0,
+   3.35
+  ],
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "10": {
+  "say": "An AI can misread. In one test, it noted the milk on a label, and left out the fish. The code kept the fish. Felix is allergic to fish, and his tray stayed on, don't serve.",
+  "seconds": 11.1218,
+  "caps": [
+   0.0,
+   5.63,
+   7.42
+  ],
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "09": {
+  "say": "And a less strict answer waits for a person. Elena's father writes: her allergy is ruled out. Three of her trays wait, for a name, a reason, and a tick. The kitchen lead approves, and now they say, serve.",
+  "seconds": 12.6774,
+  "caps": [
+   0.0,
+   2.7,
+   5.94,
+   9.87
+  ],
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "11": {
+  "say": "We tested thirty-six messages with a real AI, in four full runs. Following the links reached all ninety-seven tray changes. A simple search of past decisions named twenty-eight.",
+  "seconds": 11.7459,
+  "caps": [
+   0.0,
+   5.0,
+   8.79
+  ],
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "14": {
+  "say": "Eleven fifty-eight. Joel's lunch was made again, without the paste. He is safe. He eats at twelve, with Elena and Felix.",
+  "seconds": 7.5076,
+  "caps": [
+   0.0,
+   4.14
+  ],
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "15": {
+  "say": "School lunch is our example. The same idea fits any team whose agents decide from shared memory. Change a fact yourself. No account needed.",
+  "seconds": 9.1912,
+  "caps": [
+   0.0,
+   6.47
+  ],
+  "voice": "af_heart",
+  "speed": 1.0
+ }
+}

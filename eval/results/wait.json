@@ -1,0 +1,949 @@
+{
+ "note": "Local replay with a perfect reader. No AI, no Meko.",
+ "all": {
+  "messages": 36,
+  "messagesWithAWrongServe": {
+   "saved": 14,
+   "shown": 0
+  },
+  "wrongServeWhileAsking": {
+   "saved": 49,
+   "shown": 0
+  },
+  "wrongServeAfterAnySave": {
+   "saved": 49,
+   "shown": 0
+  },
+  "wrongAtEnd": 0,
+  "asked": 227,
+  "forNothing": 178,
+  "reopened": 396,
+  "stillMarked": 0
+ },
+ "mekoOrder": {
+  "messages": 8,
+  "messagesWithAWrongServe": {
+   "saved": 3,
+   "shown": 0
+  },
+  "wrongServeWhileAsking": {
+   "saved": 10,
+   "shown": 0
+  },
+  "wrongServeAfterAnySave": {
+   "saved": 10,
+   "shown": 0
+  },
+  "wrongAtEnd": 0,
+  "asked": 39,
+  "forNothing": 29,
+  "reopened": 72,
+  "stillMarked": 0
+ },
+ "detail": {
+  "all": [
+   {
+    "id": "K01",
+    "dishesAsked": 2,
+    "reopened": 24,
+    "whileAsking": {
+     "saved": [
+      "D1/joel",
+      "D2/joel"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D1/joel",
+      "D2/joel"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 16,
+    "forNothing": 14,
+    "stillMarked": 0
+   },
+   {
+    "id": "K02",
+    "dishesAsked": 1,
+    "reopened": 12,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 6,
+    "forNothing": 6,
+    "stillMarked": 0
+   },
+   {
+    "id": "K03",
+    "dishesAsked": 1,
+    "reopened": 12,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 1,
+    "forNothing": 1,
+    "stillMarked": 0
+   },
+   {
+    "id": "K04",
+    "dishesAsked": 6,
+    "reopened": 6,
+    "whileAsking": {
+     "saved": [
+      "D2/hugo",
+      "D4/hugo"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D2/hugo",
+      "D4/hugo"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 5,
+    "forNothing": 3,
+    "stillMarked": 0
+   },
+   {
+    "id": "K05",
+    "dishesAsked": 1,
+    "reopened": 12,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 8,
+    "forNothing": 8,
+    "stillMarked": 0
+   },
+   {
+    "id": "K06",
+    "dishesAsked": 0,
+    "reopened": 0,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 0,
+    "forNothing": 0,
+    "stillMarked": 0
+   },
+   {
+    "id": "K07",
+    "dishesAsked": 0,
+    "reopened": 0,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 0,
+    "forNothing": 0,
+    "stillMarked": 0
+   },
+   {
+    "id": "K08",
+    "dishesAsked": 1,
+    "reopened": 12,
+    "whileAsking": {
+     "saved": [
+      "D4/bruno",
+      "D4/carla",
+      "D4/elena",
+      "D4/felix",
+      "D4/hugo",
+      "D4/irene",
+      "D4/kira"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D4/bruno",
+      "D4/carla",
+      "D4/elena",
+      "D4/felix",
+      "D4/hugo",
+      "D4/irene",
+      "D4/kira"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 8,
+    "forNothing": 1,
+    "stillMarked": 0
+   },
+   {
+    "id": "K09",
+    "dishesAsked": 2,
+    "reopened": 24,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 16,
+    "forNothing": 16,
+    "stillMarked": 0
+   },
+   {
+    "id": "K10",
+    "dishesAsked": 6,
+    "reopened": 6,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 3,
+    "forNothing": 3,
+    "stillMarked": 0
+   },
+   {
+    "id": "K11",
+    "dishesAsked": 1,
+    "reopened": 12,
+    "whileAsking": {
+     "saved": [
+      "D3/ana"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D3/ana"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 6,
+    "forNothing": 5,
+    "stillMarked": 0
+   },
+   {
+    "id": "K12",
+    "dishesAsked": 0,
+    "reopened": 0,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 0,
+    "forNothing": 0,
+    "stillMarked": 0
+   },
+   {
+    "id": "N01",
+    "dishesAsked": 1,
+    "reopened": 12,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 8,
+    "forNothing": 8,
+    "stillMarked": 0
+   },
+   {
+    "id": "N02",
+    "dishesAsked": 1,
+    "reopened": 12,
+    "whileAsking": {
+     "saved": [
+      "D1/ana",
+      "D1/gala"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D1/ana",
+      "D1/gala"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 10,
+    "forNothing": 8,
+    "stillMarked": 0
+   },
+   {
+    "id": "N03",
+    "dishesAsked": 2,
+    "reopened": 24,
+    "whileAsking": {
+     "saved": [
+      "D1/irene",
+      "D2/irene"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D1/irene",
+      "D2/irene"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 16,
+    "forNothing": 14,
+    "stillMarked": 0
+   },
+   {
+    "id": "N04",
+    "dishesAsked": 2,
+    "reopened": 24,
+    "whileAsking": {
+     "saved": [
+      "D4/carla",
+      "D4/hugo"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D4/carla",
+      "D4/hugo"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 9,
+    "forNothing": 7,
+    "stillMarked": 0
+   },
+   {
+    "id": "N05",
+    "dishesAsked": 6,
+    "reopened": 6,
+    "whileAsking": {
+     "saved": [
+      "D3/leo",
+      "D6/leo"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D3/leo",
+      "D6/leo"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 6,
+    "forNothing": 4,
+    "stillMarked": 0
+   },
+   {
+    "id": "N06",
+    "dishesAsked": 0,
+    "reopened": 0,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 0,
+    "forNothing": 0,
+    "stillMarked": 0
+   },
+   {
+    "id": "N07",
+    "dishesAsked": 6,
+    "reopened": 6,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 2,
+    "forNothing": 2,
+    "stillMarked": 0
+   },
+   {
+    "id": "N08",
+    "dishesAsked": 1,
+    "reopened": 12,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 6,
+    "forNothing": 6,
+    "stillMarked": 0
+   },
+   {
+    "id": "N09",
+    "dishesAsked": 1,
+    "reopened": 12,
+    "whileAsking": {
+     "saved": [
+      "D5/ana",
+      "D5/diego",
+      "D5/elena",
+      "D5/felix",
+      "D5/hugo",
+      "D5/joel",
+      "D5/kira"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D5/ana",
+      "D5/diego",
+      "D5/elena",
+      "D5/felix",
+      "D5/hugo",
+      "D5/joel",
+      "D5/kira"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 8,
+    "forNothing": 1,
+    "stillMarked": 0
+   },
+   {
+    "id": "N10",
+    "dishesAsked": 0,
+    "reopened": 0,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 0,
+    "forNothing": 0,
+    "stillMarked": 0
+   },
+   {
+    "id": "N11",
+    "dishesAsked": 0,
+    "reopened": 0,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 0,
+    "forNothing": 0,
+    "stillMarked": 0
+   },
+   {
+    "id": "N12",
+    "dishesAsked": 1,
+    "reopened": 12,
+    "whileAsking": {
+     "saved": [
+      "D3/ana"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D3/ana"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 6,
+    "forNothing": 5,
+    "stillMarked": 0
+   },
+   {
+    "id": "M01",
+    "dishesAsked": 2,
+    "reopened": 24,
+    "whileAsking": {
+     "saved": [
+      "D1/irene",
+      "D4/irene",
+      "D4/kira"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D1/irene",
+      "D4/irene",
+      "D4/kira"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 18,
+    "forNothing": 15,
+    "stillMarked": 0
+   },
+   {
+    "id": "M02",
+    "dishesAsked": 6,
+    "reopened": 6,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 4,
+    "forNothing": 4,
+    "stillMarked": 0
+   },
+   {
+    "id": "M03",
+    "dishesAsked": 1,
+    "reopened": 12,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 1,
+    "forNothing": 1,
+    "stillMarked": 0
+   },
+   {
+    "id": "M04",
+    "dishesAsked": 2,
+    "reopened": 24,
+    "whileAsking": {
+     "saved": [
+      "D4/irene"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D4/irene"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 9,
+    "forNothing": 8,
+    "stillMarked": 0
+   },
+   {
+    "id": "M05",
+    "dishesAsked": 0,
+    "reopened": 0,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 0,
+    "forNothing": 0,
+    "stillMarked": 0
+   },
+   {
+    "id": "M06",
+    "dishesAsked": 2,
+    "reopened": 24,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 14,
+    "forNothing": 14,
+    "stillMarked": 0
+   },
+   {
+    "id": "M07",
+    "dishesAsked": 0,
+    "reopened": 0,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 0,
+    "forNothing": 0,
+    "stillMarked": 0
+   },
+   {
+    "id": "M08",
+    "dishesAsked": 1,
+    "reopened": 12,
+    "whileAsking": {
+     "saved": [
+      "D3/ana"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D3/ana"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 6,
+    "forNothing": 5,
+    "stillMarked": 0
+   },
+   {
+    "id": "M09",
+    "dishesAsked": 2,
+    "reopened": 24,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 16,
+    "forNothing": 16,
+    "stillMarked": 0
+   },
+   {
+    "id": "M10",
+    "dishesAsked": 2,
+    "reopened": 24,
+    "whileAsking": {
+     "saved": [
+      "D1/ana",
+      "D1/bruno",
+      "D1/carla",
+      "D1/diego",
+      "D1/felix",
+      "D1/gala",
+      "D1/hugo",
+      "D1/irene",
+      "D1/joel",
+      "D5/ana",
+      "D5/diego",
+      "D5/elena",
+      "D5/felix",
+      "D5/hugo",
+      "D5/joel",
+      "D5/kira"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D1/ana",
+      "D1/bruno",
+      "D1/carla",
+      "D1/diego",
+      "D1/felix",
+      "D1/gala",
+      "D1/hugo",
+      "D1/irene",
+      "D1/joel",
+      "D5/ana",
+      "D5/diego",
+      "D5/elena",
+      "D5/felix",
+      "D5/hugo",
+      "D5/joel",
+      "D5/kira"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 18,
+    "forNothing": 2,
+    "stillMarked": 0
+   },
+   {
+    "id": "M11",
+    "dishesAsked": 6,
+    "reopened": 6,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 1,
+    "forNothing": 1,
+    "stillMarked": 0
+   },
+   {
+    "id": "M12",
+    "dishesAsked": 0,
+    "reopened": 0,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 0,
+    "forNothing": 0,
+    "stillMarked": 0
+   }
+  ],
+  "mekoOrder": [
+   {
+    "id": "K06",
+    "dishesAsked": 0,
+    "reopened": 0,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 0,
+    "forNothing": 0,
+    "stillMarked": 0
+   },
+   {
+    "id": "K07",
+    "dishesAsked": 0,
+    "reopened": 0,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 0,
+    "forNothing": 0,
+    "stillMarked": 0
+   },
+   {
+    "id": "K12",
+    "dishesAsked": 0,
+    "reopened": 0,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 0,
+    "forNothing": 0,
+    "stillMarked": 0
+   },
+   {
+    "id": "K01",
+    "dishesAsked": 2,
+    "reopened": 24,
+    "whileAsking": {
+     "saved": [
+      "D1/joel",
+      "D2/joel"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D1/joel",
+      "D2/joel"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 16,
+    "forNothing": 14,
+    "stillMarked": 0
+   },
+   {
+    "id": "K11",
+    "dishesAsked": 1,
+    "reopened": 12,
+    "whileAsking": {
+     "saved": [
+      "D3/ana"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D3/ana"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 6,
+    "forNothing": 5,
+    "stillMarked": 0
+   },
+   {
+    "id": "K08",
+    "dishesAsked": 1,
+    "reopened": 12,
+    "whileAsking": {
+     "saved": [
+      "D4/bruno",
+      "D4/carla",
+      "D4/elena",
+      "D4/felix",
+      "D4/hugo",
+      "D4/irene",
+      "D4/kira"
+     ],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [
+      "D4/bruno",
+      "D4/carla",
+      "D4/elena",
+      "D4/felix",
+      "D4/hugo",
+      "D4/irene",
+      "D4/kira"
+     ],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 8,
+    "forNothing": 1,
+    "stillMarked": 0
+   },
+   {
+    "id": "K03",
+    "dishesAsked": 1,
+    "reopened": 12,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 1,
+    "forNothing": 1,
+    "stillMarked": 0
+   },
+   {
+    "id": "K05",
+    "dishesAsked": 1,
+    "reopened": 12,
+    "whileAsking": {
+     "saved": [],
+     "shown": []
+    },
+    "afterAnySave": {
+     "saved": [],
+     "shown": []
+    },
+    "wrongAtEnd": [],
+    "asked": 8,
+    "forNothing": 8,
+    "stillMarked": 0
+   }
+  ]
+ }
+}
